@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://engrbellebongyu.github.io/where-the-rain-goes/sitemap.xml

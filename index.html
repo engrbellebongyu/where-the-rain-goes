@@ -1,0 +1,896 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Where the rain goes: nature-based solutions for stormwater</title>
+<!-- seo:start -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'">
+<meta name="description" content="Free interactive lessons for college students on how rain gardens, bioswales, green roofs, and other nature-based solutions manage urban stormwater.">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<link rel="canonical" href="https://engrbellebongyu.github.io/where-the-rain-goes/">
+<meta property="og:site_name" content="Where the rain goes">
+<meta property="og:title" content="Where the rain goes: nature-based solutions for stormwater">
+<meta property="og:description" content="Free interactive lessons for college students on how rain gardens, bioswales, green roofs, and other nature-based solutions manage urban stormwater.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="en_US">
+<meta property="og:url" content="https://engrbellebongyu.github.io/where-the-rain-goes/">
+<meta property="og:image" content="https://engrbellebongyu.github.io/where-the-rain-goes/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Cross-section of a green street: a green roof, a rain garden, permeable paving, and a street tree send rain into the soil and back to the air.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://engrbellebongyu.github.io/where-the-rain-goes/og-image.png">
+<meta name="twitter:title" content="Where the rain goes: nature-based solutions for stormwater">
+<meta name="twitter:description" content="Free interactive lessons for college students on how rain gardens, bioswales, green roofs, and other nature-based solutions manage urban stormwater.">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "Where the rain goes: nature-based solutions for stormwater", "description": "Free interactive lessons for college students on how rain gardens, bioswales, green roofs, and other nature-based solutions manage urban stormwater.", "inLanguage": "en", "learningResourceType": "Interactive simulation, explainer, and practice questions", "educationalLevel": "First- and second-year college (undergraduate)", "audience": {"@type": "EducationalAudience", "educationalRole": "student"}, "teaches": ["How impervious surfaces change runoff, infiltration, and evapotranspiration", "How six nature-based solutions slow, store, soak, clean, or return stormwater to the air", "Runoff estimation with the SCS curve number method (TR-55)", "Choosing nature-based solutions that fit a site's constraints"], "about": ["Stormwater management", "Nature-based solutions", "Green infrastructure", "Sustainable drainage systems", "Low impact development", "Urban runoff"], "isAccessibleForFree": true, "license": "https://creativecommons.org/licenses/by/4.0/", "dateModified": "2026-12-12", "isPartOf": {"@type": "WebSite", "name": "Where the rain goes", "url": "https://engrbellebongyu.github.io/where-the-rain-goes/"}, "author": {"@type": "Person", "name": "Israelbelle Ferolino", "description": "Registered civil engineer and registered master plumber; MS Civil Engineering student in water resources engineering, focusing on nature-based solutions.", "affiliation": {"@type": "CollegeOrUniversity", "name": "Institute of Civil Engineering, University of the Philippines Diliman"}}, "url": "https://engrbellebongyu.github.io/where-the-rain-goes/"}</script>
+<!-- seo:end -->
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preload" href="fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/fonts.css">
+<link rel="stylesheet" href="vendor/lenis.css">
+<style>
+:root{--r-ctl:8px;--r-box:12px;--r-mark:4px;
+  color-scheme:light dark;
+  --bg:#ffffff;
+  --ink:#1f1b16;
+  --mute:#5b554c;
+  --line:#dcd6cc;
+  --panel:#f6f4f0;
+  --water:#23708a;
+  --pond:#9fd6d6;
+  --plant:#6b8a2a;
+  --plant-d:#55701f;
+  --lawn:#e3e9bd;
+  --soil:#8a5634;
+  --soil-f:#e3c38d;
+  --soil-f2:#c58552;
+  --hard:#8e8a84;
+  --hard2:#bdb6ab;
+  --asph:#615c59;
+  --paver:#d49a6a;
+  --joint:#8e6f55;
+  --sky:#dfe9e3;
+  --gw:#a9dcdc;
+  --band:#35251a;
+  --band2:#1c4f58;
+  --band-ink:#f4eee5;
+  --band-mute:#d8cdbf;
+  --focus:#23708a;
+}
+@supports (color: light-dark(#000, #fff)){:root{--bg:light-dark(#ffffff,#121512);--ink:light-dark(#1f1b16,#ece8e0);--mute:light-dark(#5b554c,#b7afa3);--line:light-dark(#dcd6cc,#383832);--panel:light-dark(#f6f4f0,#1b1f1b);--water:light-dark(#23708a,#7ccfd6);--pond:light-dark(#9fd6d6,#2a5f63);--plant:light-dark(#6b8a2a,#a9c25a);--plant-d:light-dark(#55701f,#94b04a);--lawn:light-dark(#e3e9bd,#33401f);--soil:light-dark(#8a5634,#d0a07a);--soil-f:light-dark(#e3c38d,#4a3626);--soil-f2:light-dark(#c58552,#5a4230);--hard:light-dark(#8e8a84,#8f959b);--hard2:light-dark(#bdb6ab,#6a6f75);--asph:light-dark(#615c59,#6a6562);--paver:light-dark(#d49a6a,#8a6a50);--joint:light-dark(#8e6f55,#3b3833);--sky:light-dark(#dfe9e3,#18221f);--gw:light-dark(#a9dcdc,#1d4a4d);--band:light-dark(#35251a,#241910);--band2:light-dark(#1c4f58,#0f2f35);--focus:light-dark(#23708a,#8fd8de);}}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.6 "Archivo",system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+h1,h2,h3{font-stretch:112%;font-weight:800;line-height:1.05;margin:0 0 .5em;letter-spacing:-.01em}
+h1{font-size:clamp(2.3rem,5.4vw,3.25rem)}
+h2{font-size:clamp(1.9rem,3.6vw,2.6rem);max-width:22ch}
+h3{font-size:1.25rem;line-height:1.2}
+p{margin:0 0 1em;max-width:66ch}
+a{color:var(--water);text-underline-offset:.2em}
+button,input,select{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.wrap{max-width:1240px;margin:0 auto;padding:0 clamp(16px,4vw,40px)}
+section{padding:clamp(56px,9vw,112px) 0}
+.lede{font-size:1.15rem;color:var(--mute)}
+.small{font-size:.9rem;color:var(--mute)}
+.scroll{overflow-x:auto}
+
+/* top bar */
+.top{background:var(--bg);border-bottom:1px solid var(--line);z-index:20}
+.top{position:sticky;top:0}
+.top .wrap{display:flex;align-items:center;gap:24px;min-height:60px;flex-wrap:wrap}
+.brand{font-weight:800;font-stretch:118%;text-decoration:none;color:var(--ink);font-size:1.05rem;display:flex;gap:8px;align-items:center}
+.brand svg{flex:none}
+.nav{display:flex;gap:4px;margin-left:auto;padding:6px 0}
+.nav a{flex:none;text-decoration:none;color:var(--ink);padding:10px 12px;border-radius:var(--r-ctl);font-size:.95rem}
+.nav a:hover{background:var(--panel)}
+
+/* hero */
+.hero{padding-top:clamp(28px,5vw,56px);padding-bottom:clamp(40px,6vw,72px)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(24px,4vw,56px);align-items:center}
+@media(max-width:900px){.hero .wrap{grid-template-columns:minmax(0,1fr)}}
+.hero p.lede{max-width:44ch}
+.toggle{display:inline-flex;border:2px solid var(--ink);border-radius:var(--r-ctl);padding:3px;gap:3px;margin:8px 0 6px}
+.toggle button{border:0;background:none;border-radius:calc(var(--r-ctl) - 3px);padding:10px 18px;min-height:44px;cursor:pointer;font-weight:600}
+.toggle button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.scene{position:relative;aspect-ratio:16/10;border-radius:var(--r-box);background:var(--sky);overflow:hidden}
+.scene .lay,.scene .ov{position:absolute;inset:0;width:100%;height:100%;display:block}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.ov text{font:700 34px "Archivo",sans-serif;fill:var(--ink);paint-order:stroke;stroke:var(--sky);stroke-width:10px;stroke-linejoin:round}
+.ov .t-w{fill:var(--water)}
+.ov .t-p{fill:var(--plant-d)}
+/* water in the figures: glints moving along the flow paths, drops seeping down, vapor rising */
+.fl,.seep,.rise{fill:none;stroke-linecap:round;stroke-linejoin:round;animation-timing-function:linear;animation-iteration-count:infinite;animation-play-state:paused}
+.fl{stroke:#f2fbff;stroke-width:4px;stroke-dasharray:30 50;opacity:.8;animation-name:flowA;animation-duration:3s}
+.fl.fg,.fl.fp{stroke-width:6px;stroke-dasharray:20 28;animation-name:flowB;animation-duration:1.2s}
+.seep{stroke:#9fdcec;stroke-width:10px;stroke-dasharray:0 30;animation-name:dotA;animation-duration:2.4s}
+.rise{stroke:var(--plant-d);stroke-width:9px;stroke-dasharray:0 30;opacity:.85;animation-name:dotA;animation-duration:3s}
+@keyframes flowA{to{stroke-dashoffset:-80}}
+@keyframes flowB{to{stroke-dashoffset:-48}}
+@keyframes dotA{to{stroke-dashoffset:-30}}
+.raining :is(.fl,.seep,.rise),.flowing :is(.fl,.seep,.rise){animation-play-state:running}
+.caption{margin:10px 2px 0;color:var(--mute);min-height:3.2em}
+@media(min-width:900px){.caption{min-height:5em}}
+.drop{stroke:var(--water);stroke-width:3;stroke-linecap:round;opacity:0;transition:opacity .8s}
+.raining .drop{opacity:.55;animation:fall 1.1s linear infinite}
+@keyframes fall{from{transform:translateY(-380px)}to{transform:translateY(300px)}}
+@media(max-width:600px){.ov text{font-size:52px;stroke-width:13px}.ov .minor{display:none}.kov text{font-size:44px;stroke-width:12px}.ov .fl{stroke-width:8px;stroke-dasharray:40 40}.ov .fl.fg,.ov .fl.fp{stroke-width:11px;stroke-dasharray:26 22}.ov .seep,.ov .rise{stroke-width:17px}}
+
+/* bands */
+.band{background:var(--band);color:var(--band-ink)}
+.band p,.band .small{color:var(--band-mute)}
+.band a{color:#9fd0f2}
+.band.water{background:var(--band2)}
+.band :focus-visible{outline-color:#9fd0f2}
+
+/* budget */
+#budget{min-height:100vh;display:flex;align-items:center}
+#budget>.wrap{width:100%;display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);grid-template-areas:"text bars" "notes bars";gap:18px clamp(28px,5vw,72px);align-items:center}
+#budget .btext{grid-area:text;align-self:end}#budget .bars{grid-area:bars}#budget .bnotes{grid-area:notes;align-self:start}
+@media(max-width:900px){#budget>.wrap{grid-template-columns:minmax(0,1fr);grid-template-areas:"text" "bars" "notes"}}
+.stages{display:flex;flex-wrap:wrap;gap:8px;margin:20px 0 14px}
+.stages button{border:2px solid var(--band-mute);background:none;color:var(--band-ink);border-radius:var(--r-ctl);padding:9px 14px;min-height:44px;cursor:pointer;font-weight:600}
+.stages button[aria-pressed=true]{background:var(--band-ink);color:var(--band);border-color:var(--band-ink)}
+.stage-note{min-height:3.4em}
+.bars{display:grid;gap:22px}
+.brow{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 14px;align-items:end}
+.blab{grid-column:1/-1;font-weight:600}
+.btrack{height:30px;background:rgba(255,255,255,.1);border-radius:var(--r-mark);overflow:hidden}
+.bfill{height:100%;border-radius:var(--r-mark);transition:width .6s ease}
+.no-motion .bfill{transition:none}
+.bval{font-stretch:112%;font-weight:800;font-size:1.6rem;line-height:1;font-variant-numeric:tabular-nums;text-align:right;min-width:2.7em}
+.f-et{background:#8fd17a}.f-run{background:#6cb8ee}.f-sh{background:#e4bf96}.f-dp{background:#bf9064}
+.imp{margin-top:6px;font-size:1rem}
+.imp b{font-stretch:112%}
+
+/* problem */
+.problem .wrap{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,5fr);gap:clamp(28px,5vw,72px);align-items:start}
+@media(max-width:900px){.problem .wrap{grid-template-columns:minmax(0,1fr)}}
+.hydro{width:100%;height:auto;display:block}
+.hydro text{font:600 15px "Archivo",sans-serif;fill:var(--ink)}
+.points{display:grid;gap:26px;margin-top:8px}
+.points h3{margin-bottom:.3em}
+.points p{margin:0;color:var(--mute)}
+
+/* toolkit */
+.kit-head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:end;margin-bottom:32px}
+@media(max-width:900px){.kit-head{grid-template-columns:minmax(0,1fr)}}
+.kit{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,9fr);gap:clamp(20px,3vw,40px);align-items:start}
+@media(max-width:900px){.kit{grid-template-columns:minmax(0,1fr)}}
+.tabs{display:flex;flex-direction:column;gap:4px}
+@media(max-width:900px){.tabs{flex-direction:row;flex-wrap:wrap;padding-bottom:6px}}
+.tabs button{flex:none;text-align:left;border:0;border-left:4px solid transparent;background:none;padding:12px 14px;min-height:44px;cursor:pointer;font-weight:600;border-radius:0 var(--r-ctl) var(--r-ctl) 0}
+@media(max-width:900px){.tabs button{border-left:0;border-bottom:4px solid transparent;border-radius:var(--r-ctl) var(--r-ctl) 0 0}}
+.tabs button[aria-selected=true]{border-color:var(--plant);background:var(--panel)}
+.tabs button:hover{background:var(--panel)}
+.panel{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,5fr);gap:clamp(20px,3vw,40px);align-items:start}
+@media(max-width:1100px){.panel{grid-template-columns:minmax(0,1fr)}}
+.kfig{position:relative;aspect-ratio:4/3;background:var(--sky);border-radius:var(--r-box);overflow:hidden}
+.kfig img,.kfig .ov{position:absolute;inset:0;width:100%;height:100%;display:block}
+.kov text{font-size:30px}
+.lead{fill:none;stroke:var(--ink);stroke-width:2.5px;opacity:.75}
+.dot{fill:var(--ink)}
+.panel h3{font-size:1.6rem;font-stretch:112%}
+#panel dl{margin:22px 0 0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:18px 32px}
+#panel dt{font-weight:700}
+#panel dd{margin:0;color:var(--mute)}
+.mech{display:grid;gap:8px;margin:18px 0 6px}
+.mrow{display:grid;grid-template-columns:8.5em minmax(0,1fr) 4.5em;gap:10px;align-items:center;font-size:.95rem}
+.mbar{display:grid;grid-template-columns:1fr 1fr;gap:3px;height:12px}
+.mbar i{background:var(--line);border-radius:var(--r-mark)}
+.mbar i.on{background:var(--plant)}
+.mrow span:last-child{color:var(--mute)}
+.note{border-left:4px solid var(--soil);padding:4px 0 4px 14px;color:var(--mute);margin-top:18px}
+.aw{stroke:var(--water);stroke-width:3;fill:none;stroke-linecap:round}.awh{fill:var(--water)}
+.as{stroke:var(--soil);stroke-width:3;fill:none;stroke-linecap:round}.ash{fill:var(--soil)}
+.ap{stroke:var(--plant-d);stroke-width:3;fill:none;stroke-linecap:round}.aph{fill:var(--plant-d)}
+.stem{stroke:var(--plant-d);stroke-width:2.2;stroke-linecap:round}
+
+/* lab */
+.lab-head{max-width:760px;margin-bottom:28px}
+.lab{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(24px,4vw,56px);align-items:start}
+@media(max-width:980px){.lab{grid-template-columns:minmax(0,1fr)}}
+.palette{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:14px}
+.palette button{display:flex;align-items:center;gap:8px;border:2px solid var(--line);background:var(--bg);border-radius:var(--r-ctl);padding:6px 10px 6px 6px;min-height:44px;cursor:pointer;font-size:.92rem;font-weight:600}
+.palette button[aria-checked=true]{border-color:var(--ink);box-shadow:inset 0 0 0 1px var(--ink)}
+.sw{width:28px;height:28px;border-radius:var(--r-mark);flex:none;border:1px solid var(--line)}
+.grid{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:3px;background:var(--line);padding:3px;border-radius:var(--r-ctl);user-select:none;-webkit-user-select:none;touch-action:manipulation}
+.grid [role=row]{display:contents}
+.cell{aspect-ratio:1;border:0;padding:0;border-radius:var(--r-mark);cursor:crosshair;width:100%}
+.cell:focus-visible{outline-offset:-3px;outline-color:#fff;box-shadow:0 0 0 3px var(--focus)}
+.cv-R{background:repeating-linear-gradient(45deg,var(--hard) 0 6px,var(--hard2) 6px 8px)}
+.cv-P{background:var(--asph)}
+.cv-L{background:radial-gradient(circle at 35% 35%,var(--plant) 0 1.6px,transparent 2.2px) 0 0/9px 9px,var(--lawn)}
+.cv-T{background:radial-gradient(circle,var(--plant-d) 0 40%,transparent 42%) center/90% 90% no-repeat,radial-gradient(circle at 35% 35%,var(--plant) 0 1.6px,transparent 2.2px) 0 0/9px 9px,var(--lawn)}
+.cv-G{background:repeating-linear-gradient(45deg,var(--plant) 0 6px,var(--hard) 6px 8px)}
+.cv-V{background:linear-gradient(90deg,var(--joint) 1.5px,transparent 1.5px) 0 0/10px 10px,linear-gradient(0deg,var(--joint) 1.5px,transparent 1.5px) 0 0/10px 10px,var(--paver)}
+.cv-B{background:radial-gradient(circle at 35% 35%,var(--plant-d) 0 3px,transparent 3.6px) 0 0/13px 13px,var(--pond)}
+.lab-actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px;align-items:center}
+.btn{border:2px solid var(--ink);background:var(--bg);border-radius:var(--r-ctl);padding:8px 14px;min-height:44px;cursor:pointer;font-weight:600}
+.btn:hover{background:var(--panel)}
+.btn:disabled{opacity:.45;cursor:not-allowed}
+.btn.quiet{border-color:var(--line)}
+.mix{margin:12px 0 0;font-size:.95rem;color:var(--mute)}
+.ctl{display:grid;gap:18px;padding:20px;border:1px solid var(--line);border-radius:var(--r-box)}
+.ctl label,.ctl legend{font-weight:700;display:block;margin-bottom:6px}
+.ctl fieldset{border:0;padding:0;margin:0}
+.range{display:flex;gap:12px;align-items:center}
+.range input{flex:1;accent-color:var(--water);height:44px}
+.range output{font-stretch:112%;font-weight:800;font-size:1.25rem;min-width:4.5ch;text-align:right;font-variant-numeric:tabular-nums}
+.soils{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}
+.soils label{font-weight:500;margin:0;display:flex;gap:8px;align-items:center;border:1px solid var(--line);border-radius:var(--r-ctl);padding:8px 10px;min-height:44px;cursor:pointer}
+.soils input{accent-color:var(--soil);width:18px;height:18px}
+.soils label:has(input:checked){border-color:var(--ink)}
+.result{margin-top:22px}
+.big{font-stretch:115%;font-weight:800;font-size:clamp(3rem,7vw,4.4rem);line-height:1;color:var(--water);font-variant-numeric:tabular-nums}
+.result .say{font-size:1.15rem;font-weight:600;margin:6px 0 4px}
+.rbars{display:grid;gap:14px;margin:20px 0 14px}
+.rrow{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 12px}
+.rrow .rl{font-weight:600}
+.rrow .rv{font-variant-numeric:tabular-nums;color:var(--mute)}
+.rtrack{grid-column:1/-1;height:16px;background:var(--panel);border-radius:var(--r-mark);overflow:hidden}
+.rfill{height:100%;border-radius:var(--r-mark);transition:width .35s ease-out}
+.r-leave{background:var(--water)}.r-nbs{background:var(--plant)}.r-nat{background:var(--soil)}.r-wet{background:var(--hard)}
+.ref{border-top:1px solid var(--line);padding-top:12px}
+details{margin-top:28px;border:1px solid var(--line);border-radius:var(--r-box);padding:4px 20px}
+summary{cursor:pointer;font-weight:700;padding:12px 0;min-height:44px}
+details .eq,.worked .eq{font-family:"Archivo",sans-serif;font-stretch:90%;background:var(--panel);padding:10px 14px;border-radius:var(--r-ctl)}
+.eq span{display:inline-block;margin-right:1.6em}
+.cntable{border-collapse:collapse;margin:8px 0 18px;font-size:.95rem}
+.cntable th,.cntable td{border-bottom:1px solid var(--line);padding:6px 10px;text-align:left}
+.cntable td:not(:first-child),.cntable th:not(:first-child){text-align:right;font-variant-numeric:tabular-nums}
+.stor{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px;margin:8px 0 18px}
+.stor label{font-weight:600;display:grid;gap:4px}
+.stor input{border:1px solid var(--line);border-radius:var(--r-ctl);padding:8px 10px;font-size:16px;background:var(--bg);min-height:44px;width:100%}
+
+/* fit finder */
+.conds{display:flex;flex-wrap:wrap;gap:8px;margin:22px 0 30px}
+.conds button{border:2px solid var(--band-mute);background:none;color:var(--band-ink);border-radius:var(--r-ctl);padding:9px 16px;min-height:44px;cursor:pointer;font-weight:600}
+.conds button[aria-pressed=true]{background:var(--band-ink);color:var(--band2);border-color:var(--band-ink)}
+.fits{display:grid;gap:2px}
+.fit{display:grid;grid-template-columns:15em minmax(0,1fr);gap:8px 24px;padding:16px 0;border-top:1px solid rgba(255,255,255,.18)}
+@media(max-width:700px){.fit{grid-template-columns:minmax(0,1fr)}}
+.fit h3{margin:0 0 4px;font-size:1.15rem}
+.verdict{display:inline-block;white-space:nowrap;font-weight:700;font-size:.9rem;padding:3px 10px;border-radius:var(--r-ctl)}
+.vn{background:#e6dfd2;color:#2b2620}.v2{background:#8fd17a;color:#12280b}.v1{background:#f0d48a;color:#3a2a05}.v0{background:#f2a7a0;color:#3d0d08}
+.fit ul{margin:0;padding-left:1.1em;color:var(--band-mute)}
+.fit li{margin:2px 0}
+.fit li b{color:var(--band-ink);font-weight:600}
+.empty{color:var(--band-mute);font-size:1.1rem}
+
+/* quiz */
+.quiz{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,460px),1fr));gap:20px 40px;margin-top:28px}
+.q{border:0;border-top:2px solid var(--ink);padding:16px 0 0;margin:0}
+.q legend{font-weight:700;font-size:1.08rem;padding:0;margin-bottom:10px;float:left;width:100%}
+.q label{display:flex;gap:10px;align-items:center;padding:8px 10px;border-radius:var(--r-ctl);min-height:44px;cursor:pointer;clear:both}
+.q label:hover{background:var(--panel)}
+.q input{width:20px;height:20px;accent-color:var(--water);flex:none}
+.fb{margin:8px 0 0;min-height:1.6em}
+.fb.ok b{color:var(--plant-d)}
+.fb.no b{color:#b3261e;color:light-dark(#b3261e,#f2a7a0)}
+.score{font-weight:700;font-size:1.1rem;margin-top:24px}
+
+.aka{color:var(--mute);margin:-.2em 0 .6em}
+.pages{margin-top:28px;color:var(--mute)}
+
+.skip{position:absolute;left:12px;top:-80px;z-index:50;background:var(--ink);color:var(--bg);padding:10px 16px;border-radius:var(--r-ctl);text-decoration:none;font-weight:700}
+.skip:focus{top:12px}
+.nav .motion{flex:none;border:1px solid var(--line);background:none;border-radius:var(--r-ctl);padding:8px 12px;min-height:44px;cursor:pointer;font:inherit;font-size:.95rem;color:var(--ink)}
+.nav .motion[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.no-motion .drop,.no-motion .raining .drop{animation:none;opacity:0}
+.no-motion :is(.fl,.seep,.rise){animation:none}
+main:focus{outline:none}
+
+.live{margin:12px 0 0;font-size:1.02rem}
+.live b{color:var(--water);font-size:1.35rem;font-variant-numeric:tabular-nums}
+#liveCh{color:var(--mute)}
+.lab-tools{margin-top:12px}
+.stormsg{min-height:1.4em;margin:4px 0 8px;color:light-dark(#9a3412,#fdba74);font-weight:600}
+.stor input[aria-invalid=true]{border-color:light-dark(#b3261e,#f2a7a0);outline:2px solid light-dark(#b3261e,#f2a7a0)}
+#pSay p{margin-bottom:.6em}
+.fitnote{color:var(--band-mute);min-height:1.4em;margin:-14px 0 18px}
+.fit li.na{opacity:.8}
+.fitorder{color:var(--band-mute);margin:0 0 6px;font-size:.95rem}
+.tryfirst{display:inline-block;margin-left:8px;font-weight:700;font-size:.85rem;padding:3px 10px;border-radius:var(--r-ctl);border:1px solid currentColor}
+.lab.locked .grid{opacity:.5}
+.gate{margin:12px 0 0;font-weight:600}
+.qcount{font-weight:400;font-size:.95rem;color:var(--mute)}
+.band .qcount{color:var(--band-mute)}
+.tag{display:inline-block;font-size:.78rem;font-weight:700;padding:0 6px;margin-right:6px;border:1px solid var(--line);border-radius:var(--r-mark);color:var(--ink)}
+.local{margin-top:40px;padding:22px 24px;border-radius:var(--r-box);background:var(--panel)}
+.local h3{margin:0 0 .5em}.local ul{margin:0;padding-left:1.2em;display:grid;gap:10px;max-width:90ch}
+.remember{margin-top:36px;padding:20px 24px;border:2px solid var(--ink);border-radius:var(--r-box)}
+.remember h3{margin:0 0 .4em}.remember ol{margin:0;padding-left:1.3em;display:grid;gap:6px}
+.worked{margin:28px 0 8px;max-width:80ch}.worked h3{margin-bottom:.4em}
+.srcs>summary{cursor:pointer;font-weight:700;padding:10px 0;color:#9fd0f2}
+.refpop{position:fixed;left:50%;bottom:16px;transform:translateX(-50%);width:min(560px,calc(100% - 24px));z-index:60;background:var(--bg);color:var(--ink);border:1px solid var(--line);border-radius:var(--r-box);box-shadow:0 10px 30px rgba(0,0,0,.25);padding:16px 18px;font-size:.95rem;overflow-wrap:anywhere}
+.refpop .row{margin-top:10px;justify-content:space-between}
+@media(max-width:640px){table.evtab,table.cntable{min-width:0;width:100%}.evtab thead,.cntable thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.evtab tr,.cntable tr{display:block;padding:12px 0;border-bottom:1px solid var(--line)}
+.evtab th,.evtab td,.cntable td{display:block;border:0;padding:4px 0}
+.evtab td::before,.cntable td::before{content:attr(data-label);display:block;font-weight:700;color:var(--ink);font-size:.85rem}
+.cntable td:not(:first-child){text-align:left}.cntable td:first-child{font-weight:700}}
+.nav .motion b{display:inline-block;min-width:2.2em;margin-left:4px;padding:1px 6px;border-radius:var(--r-mark);background:var(--panel);font-size:.85rem}
+.nav .motion[aria-checked=true] b{background:#55701f;color:#fff}
+@media(max-width:700px){.top .wrap{flex-wrap:nowrap;gap:8px;min-height:52px}.brand .bt{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}.nav{flex:1;flex-wrap:nowrap;margin-left:0;overflow-x:auto;gap:2px;scrollbar-width:none}.nav::-webkit-scrollbar{display:none}.nav a{display:inline-flex;align-items:center;min-height:44px;padding:8px 9px}.nav .motion{position:sticky;right:0;margin-left:auto;background:var(--bg);box-shadow:-10px 0 10px var(--bg)}}
+
+.jobs-line{margin:0;color:var(--ink);font-size:1.05rem}
+.jobs-line b{font-stretch:112%}
+.points .lead{margin-bottom:18px}
+.points .lead p{color:var(--ink);font-size:1.08rem}
+.problem .side{display:grid;gap:26px;align-content:start;padding-top:6px}
+.problem .side h3{font-size:1.1rem}
+
+/* citations */
+.cite{color:inherit;font-size:.92em;text-decoration-thickness:1px;text-underline-offset:.18em;white-space:nowrap}
+.band .cite{color:#9fd0f2}
+/* approach + evidence */
+.approach{padding:clamp(48px,7vw,88px) 0;border-top:1px solid var(--line)}
+.cols2{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,380px),1fr));gap:8px 56px}
+.cols2 p{margin:0 0 1em}
+.pats{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:26px 40px;margin-top:28px;padding:0;list-style:none}
+.pats h3{font-size:1.1rem;margin:0 0 .3em}.pats p{margin:0;color:var(--mute)}
+.evidence{padding:clamp(48px,7vw,88px) 0;border-top:1px solid var(--line)}
+.evtab{border-collapse:collapse;font-size:.95rem;min-width:820px;margin-top:22px}
+.evtab th,.evtab td{border-bottom:1px solid var(--line);padding:10px 12px;text-align:left;vertical-align:top}
+.evtab thead th{font-stretch:112%;border-bottom:2px solid var(--ink)}
+.evtab tbody th{font-weight:800;font-stretch:112%;white-space:nowrap}
+.evtab td{color:var(--mute)}
+.refs{list-style:none;padding:0;margin:0;display:grid;gap:10px;max-width:92ch}
+.refs li{padding-left:2em;text-indent:-2em;color:var(--band-mute);overflow-wrap:anywhere}
+.refs li:target{outline:2px solid #9fd0f2;outline-offset:4px;border-radius:4px}
+
+/* words */
+.words{padding:clamp(40px,6vw,64px) 0;border-top:1px solid var(--line)}
+.words dl{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));gap:20px 32px;margin:18px 0 0}
+.words dt{font-weight:800;font-stretch:112%;font-size:1.1rem}
+.words dd{margin:4px 0 0;color:var(--mute)}
+
+/* quick checks */
+.qc{margin-top:48px;border-top:2px solid var(--ink);padding-top:18px;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:28px 48px}
+.qc>h3{grid-column:1/-1;margin:0}
+.qc .q{border-top:0;padding-top:0}
+.sa label.ql{display:block;font-weight:700;font-size:1.08rem;margin-bottom:10px}
+textarea{width:100%;min-height:110px;border:1px solid var(--line);border-radius:var(--r-ctl);padding:10px 12px;font:inherit;font-size:16px;background:var(--bg);color:var(--ink);resize:vertical}
+.model{background:var(--panel);border-radius:var(--r-ctl);padding:12px 16px;margin-top:10px}
+.model p{margin:0 0 .5em}
+.model ul{margin:0;padding-left:1.2em}
+.sa .btn{margin-top:10px}
+
+/* predict + challenge */
+.predict,.chal{border:2px solid var(--ink);border-radius:var(--r-box);padding:18px 20px;margin-bottom:22px}
+.predict h3,.chal h3{margin-bottom:.4em}
+.predict p,.chal p{margin-bottom:.7em}
+.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.hold{border:1px dashed var(--line);border-radius:var(--r-box);padding:22px;color:var(--mute);margin-top:22px}
+.chal{margin-top:24px}
+.chstat{font-weight:600}
+.chstat.win{color:var(--plant-d)}
+
+/* apply */
+.apply .grid3{display:grid;gap:22px;margin-top:22px;max-width:860px}
+.apply label{font-weight:700;display:block;margin-bottom:8px}
+
+/* sources + footer */
+footer{padding:28px 0 40px;border-top:1px solid rgba(255,255,255,.18)}
+
+@media (prefers-reduced-motion: reduce){
+  .drop,.raining .drop{animation:none;opacity:0}
+  .fl,.seep,.rise{animation:none}
+  .rfill{transition:none}
+  html{scroll-behavior:auto}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#hero" aria-label="Where the rain goes, back to top">
+      <svg width="22" height="26" viewBox="0 0 22 26" aria-hidden="true"><path d="M11 1C11 1 2 12 2 17a9 9 0 0 0 18 0C20 12 11 1 11 1Z" fill="var(--water)"/></svg>
+      <span class="bt">Where the rain goes</span>
+    </a>
+    <nav class="nav scroll" aria-label="Sections">
+      <a href="#budget">Paving</a>
+      <a href="#problem">Problems</a>
+      <a href="#toolkit">Toolkit</a>
+      <a href="#evidence">Evidence</a>
+      <a href="#lab">Block lab</a>
+      <a href="#fit">Fit finder</a>
+      <a href="#apply">Apply it</a>
+      <button type="button" id="motionBtn" class="motion" role="switch" aria-checked="true">Animations <b aria-hidden="true">On</b></button>
+    </nav>
+  </div>
+</header>
+
+<main id="main" tabindex="-1">
+<!-- kit:start -->
+<template id="art-rg"><div class="kfig" role="img" aria-label="A rain garden in cut-away: rain runs off a parking lot as a thin sheet, through a curb cut, and into a planted basin, where it ponds and soaks down through a soil mix and a gravel layer with an underdrain pipe into the native soil."><img src="img/kit_rg.webp" width="1200" height="900" alt="" loading="lazy" decoding="async"><svg class="ov kov" viewBox="0 0 1200 900" aria-hidden="true"><path class="fl" d="M243 561 L259 552 L275 543 L290 535 L305 526 L320 518 L334 510 L340 501 L346 492 L352 483 L357 474 L363 466 L368 458 L373 450 L377 444"/><path class="fl" d="M232 521 L250 514 L267 508 L284 501 L302 494 L318 488 L330 480 L339 472 L348 464 L357 456 L366 448 L375 441"/><path class="fl" d="M222 489 L242 484 L260 479 L279 474 L297 469 L315 464 L329 458 L342 452 L356 446 L369 440 L373 438"/><path class="fl" d="M214 459 L233 456 L252 453 L270 450 L288 447 L306 444 L324 442 L342 439 L360 436 L371 434"/><path class="fl" d="M206 428 L224 428 L243 426 L261 426 L279 425 L298 424 L314 425 L331 427 L347 428 L364 430 L370 431"/><path class="fl" d="M197 398 L213 398 L229 399 L245 400 L262 401 L278 402 L293 404 L306 408 L319 412 L332 416 L345 420 L358 424 L368 427"/><path class="fl" d="M189 370 L203 372 L217 374 L232 375 L246 377 L261 379 L275 381 L287 385 L296 390 L306 395 L316 399 L327 404 L337 409 L348 414 L358 420 L366 423"/><path class="fl" d="M181 342 L193 344 L205 347 L217 350 L230 352 L242 355 L255 358 L267 360 L277 364 L284 369 L292 374 L300 379 L309 384 L317 390 L325 395 L334 400 L342 406 L351 411 L360 417 L363 419"/><path class="fl fg" d="M378 433 L396 434 L413 435 L430 433 L446 431"/><path class="fl fg" d="M473 441 L489 448 L505 455 L510 457"/><path class="seep" d="M554 590 L554 672"/><path class="seep" d="M594 605 L594 672"/><path class="seep" d="M634 590 L634 672"/><path class="seep" d="M674 605 L674 672"/><path class="rise" d="M668 283 L672 148"/><path class="rise" d="M712 298 L716 148"/><text class="t-w" x="259" y="378" text-anchor="middle">Runoff from paving</text><text class="t-w" x="642" y="411" text-anchor="middle">Ponds briefly</text><text class="t-p" x="734" y="162" text-anchor="start">Back to the air</text><text x="548" y="636" text-anchor="end">Soil mix filters it</text><text x="553" y="728" text-anchor="end">Gravel layer stores it</text><text x="726" y="696" text-anchor="start">Underdrain for slow soils</text><text class="minor" x="988" y="604" text-anchor="middle">Native soil</text></svg></div></template>
+<template id="art-sw"><div class="kfig" role="img" aria-label="A bioswale in cut-away: rain runs off a road as a thin sheet and down a grassy bank into a shallow planted channel, flows slowly along it past a stone check dam, and partly soaks into the soil."><img src="img/kit_sw.webp" width="1200" height="900" alt="" loading="lazy" decoding="async"><svg class="ov kov" viewBox="0 0 1200 900" aria-hidden="true"><path class="fl" d="M242 557 L262 553 L283 549 L304 545 L324 542 L344 538 L364 534 L384 530 L403 527 L423 523 L442 520 L461 516 L480 512 L499 509 L517 506 L536 502 L547 503"/><path class="fl" d="M564 508 L580 513 L596 522"/><path class="fl" d="M618 533 L634 538 L649 544 L666 548 L684 551 L690 552"/><path class="fl" d="M228 507 L247 503 L267 500 L286 496 L305 493 L324 490 L343 486 L362 483 L380 480 L398 477 L416 474 L435 470 L452 467 L470 464 L488 461 L505 458 L511 457"/><path class="fl" d="M532 464 L548 469 L553 472"/><path class="fl" d="M563 477 L579 485 L594 492 L609 497 L624 502 L642 506 L653 508"/><path class="fl" d="M215 462 L234 459 L252 456 L270 453 L288 450 L306 447 L324 444 L342 441 L359 438 L377 436 L394 433 L411 430 L428 427 L445 424 L462 422 L478 419 L489 420"/><path class="fl" d="M572 456 L587 461"/><path class="fl" d="M598 463 L614 467 L619 468"/><path class="fl" d="M204 423 L221 420 L239 417 L256 414 L273 412 L290 409 L307 406 L324 404 L341 401 L357 399 L374 396 L390 394 L406 391 L422 388 L438 386 L454 384 L464 384"/><path class="fl" d="M479 390 L493 395 L502 400"/><path class="fl" d="M194 387 L210 385 L227 382 L244 380 L260 377 L276 375 L292 373 L308 370 L324 368 L340 366 L356 363 L371 361 L387 359 L402 356 L417 354 L432 352 L442 353"/><path class="fl" d="M185 355 L201 353 L216 351 L232 349 L248 346 L263 344 L279 342 L294 340 L309 338 L324 336 L339 334 L354 331 L369 329 L384 327 L398 325 L413 323 L422 324"/><path class="fl" d="M435 329 L448 334 L452 336"/><path class="fl" d="M461 341 L474 348 L479 351"/><path class="fl fg" d="M566 352 L571 356 L575 362 L578 365"/><path class="fl fg" d="M583 370 L588 375 L593 381 L598 386 L599 388"/><path class="fl fg" d="M604 394 L610 400 L615 405 L620 411 L626 417 L631 423 L637 430 L643 436 L644 438"/><path class="fl fg" d="M648 442 L654 449 L660 456 L667 462 L673 469 L680 476 L686 484 L688 486"/><path class="fl fg" d="M700 499 L706 506 L714 514 L721 522 L728 530 L736 539 L744 547 L749 553"/><path class="seep" d="M712 593 L706 695"/><path class="seep" d="M752 608 L746 695"/><path class="seep" d="M792 593 L786 695"/><text class="t-w" x="267" y="402" text-anchor="middle">Road runoff</text><text class="t-w" x="594" y="312" text-anchor="start">Flows slowly along it</text><text x="759" y="370" text-anchor="start">Stone check dam</text><text x="776" y="677" text-anchor="start">Some soaks in</text><text class="t-p minor" x="555" y="537" text-anchor="end">Planted channel</text></svg></div></template>
+<template id="art-gr"><div class="kfig" role="img" aria-label="A green roof cut open at the edge: plants grow in a growing medium over a filter fabric, a drainage layer, and a waterproof membrane on the roof deck. Rain soaks into the medium; the excess drains along the drainage layer to a roof drain and down the downspout."><img src="img/kit_gr.webp" width="1200" height="900" alt="" loading="lazy" decoding="async"><svg class="ov kov" viewBox="0 0 1200 900" aria-hidden="true"><path class="fl fp" d="M295 489 L317 485 L339 482 L360 478 L381 474 L402 471 L423 468 L444 464 L464 461 L485 457 L505 454 L525 451 L544 447 L564 444 L583 441 L602 438 L621 434 L640 431 L659 428 L677 425 L696 422 L714 419 L732 416 L750 413 L767 410 L785 407 L802 404 L820 402 L837 399 L854 396 L870 393 L887 390 L903 388 L920 385 L925 384"/><path class="fl fp" d="M964 364 L961 382 L959 399 L957 416 L955 433 L953 450 L950 467 L948 483 L946 499 L944 515 L942 531 L940 546 L938 562 L936 577 L934 592 L933 607 L931 621 L929 636 L927 650 L925 664 L923 678 L922 692 L927 709 L933 721"/><path class="rise" d="M403 220 L395 67"/><path class="rise" d="M433 236 L425 67"/><path class="rise" d="M463 220 L455 67"/><text class="t-p" x="465" y="81" text-anchor="start">Back to the air</text><path class="lead" d="M329 360 L247 292"/><circle class="dot" cx="329" cy="360" r="5"/><text class="t-p" x="239" y="300" text-anchor="end">Plants</text><path class="lead" d="M279 438 L279 389"/><circle class="dot" cx="279" cy="438" r="5"/><text x="271" y="398" text-anchor="end">Growing medium</text><path class="lead" d="M282 466 L260 459"/><circle class="dot" cx="282" cy="466" r="5"/><text x="252" y="468" text-anchor="end">Filter fabric</text><path class="lead" d="M284 482 L279 517"/><circle class="dot" cx="284" cy="482" r="5"/><text x="271" y="526" text-anchor="end">Drainage layer</text><path class="lead" d="M286 500 L260 577"/><circle class="dot" cx="286" cy="500" r="5"/><text x="252" y="586" text-anchor="end">Waterproofing</text><path class="lead" d="M289 525 L227 642"/><circle class="dot" cx="289" cy="525" r="5"/><text x="219" y="651" text-anchor="end">Roof deck</text><text class="t-w" x="890" y="684" text-anchor="end">Out through the downspout</text></svg></div></template>
+<template id="art-pp"><div class="kfig" role="img" aria-label="Permeable pavement in cut-away: rain falls on pavers and soaks straight down through the open joints into a thin gravel bed and a deep stone base that stores water, which soaks into the native soil or leaves through an underdrain."><img src="img/kit_pp.webp" width="1200" height="900" alt="" loading="lazy" decoding="async"><svg class="ov kov" viewBox="0 0 1200 900" aria-hidden="true"><path class="seep" d="M386 564 L394 674"/><path class="seep" d="M579 528 L580 634"/><path class="seep" d="M756 494 L750 598"/><path class="seep" d="M918 464 L907 565"/><path class="seep" d="M494 703 L497 806"/><path class="seep" d="M534 718 L537 806"/><path class="seep" d="M574 703 L577 806"/><text class="t-w" x="756" y="442" text-anchor="middle">Soaks through the joints</text><text class="minor" x="623" y="525" text-anchor="end">Pavers on a gravel bed</text><text x="737" y="581" text-anchor="middle">Stone base</text><text class="t-w" x="734" y="635" text-anchor="middle">Stored water</text><text class="minor" x="731" y="706" text-anchor="middle">Native soil</text><text x="1003" y="581" text-anchor="start">Underdrain</text><text x="567" y="788" text-anchor="start">Soaks in</text></svg></div></template>
+<template id="art-wl"><div class="kfig" role="img" aria-label="A constructed wetland: stormwater pours from a pipe into a rocky forebay, spreads slowly through a shallow pool with reeds, cattails, and lily pads over a clay liner, and leaves through an outlet riser."><img src="img/kit_wl.webp" width="1200" height="900" alt="" loading="lazy" decoding="async"><svg class="ov kov" viewBox="0 0 1200 900" aria-hidden="true"><path class="fl fg" d="M306 444 L325 451 L342 459 L358 466"/><path class="fl" d="M418 481 L435 480 L451 479 L468 478 L484 478"/><path class="fl" d="M495 477 L512 476 L528 475 L545 474 L561 473 L577 472 L594 471 L599 471"/><path class="fl" d="M610 470 L626 469 L642 468 L657 467 L673 466 L689 465 L705 464 L721 462 L736 461 L750 459 L761 454 L768 450"/><path class="fl" d="M776 447 L786 442 L790 441"/><path class="fl" d="M418 481 L434 478"/><path class="fl" d="M445 476 L461 474 L472 472"/><path class="fl" d="M498 468 L514 465 L529 462 L539 460"/><path class="fl" d="M550 459 L565 456 L570 455"/><path class="fl" d="M580 454 L595 451 L610 448 L625 446 L639 444 L649 442"/><path class="fl" d="M668 438 L683 436 L697 434 L711 431 L725 429 L738 426 L752 423 L765 420 L778 418 L782 417"/><path class="fl" d="M418 481 L432 476 L442 473"/><path class="fl" d="M470 464 L484 459 L498 455 L511 451 L524 446 L538 442"/><path class="fl" d="M555 436 L568 432 L581 429 L589 426"/><path class="fl" d="M606 421 L619 417 L631 414 L643 410 L655 406 L667 403 L679 399 L693 398 L707 398 L722 398 L736 397 L751 397 L766 397 L780 397 L785 397"/><path class="rise" d="M463 285 L457 148"/><path class="rise" d="M507 300 L501 148"/><text class="t-w" x="150" y="436" text-anchor="middle">Inflow</text><text x="433" y="536" text-anchor="middle">Forebay traps sediment</text><text class="t-w" x="688" y="468" text-anchor="middle">Holds water for days</text><text class="t-p" x="688" y="231" text-anchor="start">Marsh plants clean it</text><text class="t-w" x="910" y="380" text-anchor="middle">Slow outflow</text><text class="minor" x="885" y="614" text-anchor="start">Clay liner</text><text class="t-p" x="519" y="162" text-anchor="start">Back to the air</text></svg></div></template>
+<template id="art-tr"><div class="kfig" role="img" aria-label="A street tree with a tree pit: rain runs off the street as a thin sheet into the gutter and a curb inlet, then along a pipe into soil cells under the sidewalk, where roots grow and water soaks into the ground; the canopy catches rain and returns water to the air."><img src="img/kit_tr.webp" width="1200" height="900" alt="" loading="lazy" decoding="async"><svg class="ov kov" viewBox="0 0 1200 900" aria-hidden="true"><path class="fl fg" d="M384 370 L388 375 L391 380 L394 386 L397 391 L400 396 L404 402 L407 408 L410 414 L414 420 L418 426 L421 432 L425 438 L429 444 L432 451 L436 458 L440 464 L444 471 L449 478 L453 485 L457 493 L469 494 L485 493"/><path class="fl fg" d="M519 596 L513 587 L508 578 L502 568 L497 560 L492 551 L487 542 L482 534 L477 526 L472 518 L468 510 L463 502 L459 495 L474 494 L485 493"/><path class="fl" d="M262 629 L281 626 L300 622 L319 618 L338 614 L356 611 L375 607 L393 603 L412 600 L430 596 L448 593 L465 589 L483 586 L500 582"/><path class="fl" d="M248 581 L266 578 L285 574 L303 571 L320 568 L338 564 L356 561 L373 558 L391 555 L408 552 L425 548 L442 545 L459 542 L475 539"/><path class="fl" d="M236 538 L253 535 L271 532 L288 529 L305 526 L322 523 L338 520 L355 517 L372 514 L388 511 L404 508 L421 506 L437 503 L453 500"/><path class="fl" d="M225 499 L242 496 L258 494 L274 491 L291 488 L307 486 L323 483 L339 480 L355 478 L370 475 L386 472 L401 470 L417 467 L432 465"/><path class="fl" d="M215 464 L231 461 L247 459 L262 456 L278 454 L293 451 L309 449 L324 447 L339 444 L354 442 L369 439 L384 437 L399 435 L413 432"/><path class="fl" d="M206 432 L221 429 L236 427 L251 425 L266 423 L281 420 L296 418 L310 416 L325 414 L339 412 L354 409 L368 407 L382 405 L396 403"/><path class="fl" d="M198 405 L213 402 L228 400 L242 398 L256 396 L271 394 L285 392 L299 390 L313 388 L327 386 L341 384 L354 382 L368 380 L382 378"/><path class="fl fp" d="M561 649 L578 645 L596 642 L612 638 L629 634 L646 631 L662 627 L679 624 L695 620 L711 617 L727 613 L743 610 L759 607 L774 603 L790 600 L805 597 L821 593 L836 590 L851 587 L866 584 L881 580 L895 577 L910 574 L924 571 L939 568 L953 565 L967 562 L981 559 L995 556 L1009 553 L1014 552"/><path class="seep" d="M675 636 L672 729"/><path class="seep" d="M798 609 L791 700"/><path class="seep" d="M913 584 L903 673"/><path class="seep" d="M887 689 L877 766"/><path class="seep" d="M923 704 L913 766"/><path class="seep" d="M959 689 L949 766"/><path class="rise" d="M889 124 L889 24"/><path class="rise" d="M917 139 L917 24"/><text class="t-w" x="278" y="459" text-anchor="middle">Street runoff</text><text class="minor" x="461" y="548" text-anchor="end">Curb inlet</text><text class="t-p" x="623" y="92" text-anchor="end">Canopy catches rain</text><text class="t-p" x="910" y="36" text-anchor="start">Back to the air</text><text x="985" y="552" text-anchor="end">Soil cells under the sidewalk</text><text x="943" y="748" text-anchor="start">Soaks in</text></svg></div></template>
+<!-- kit:end -->
+<section class="hero" id="hero">
+  <div class="wrap">
+    <div>
+      <h1>Where the rain goes</h1>
+      <p class="lede">On natural ground, most rain soaks in or returns to the air. On a paved city block, more than half of it can run straight into the drains (<a class="cite" href="#ref-epa2003">U.S. EPA, 2003</a>). Nature-based solutions give that water somewhere to go again.</p>
+      <p>Switch the street below from paved to green and watch where the water goes. Then test the same ideas on a whole city block.</p>
+      <div class="toggle" role="group" aria-label="Street type">
+        <button type="button" id="mGray" aria-pressed="true">Paved street</button>
+        <button type="button" id="mGreen" aria-pressed="false">Green street</button>
+      </div>
+    </div>
+    <figure style="margin:0">
+      <!-- hero:start -->
+      <div class="scene raining" id="scene" role="img" aria-labelledby="sceneTitle">
+        <span id="sceneTitle" class="sr">Cut-away model of a city block in the rain: a building, a plaza, a street, a sidewalk, and a storm drain, above layers of topsoil, subsoil, sand and gravel, and groundwater. Rain falls on the block. On the paved street it runs off every hard surface as a thin sheet of water into the gutter and the storm drain. In the green version, most of it soaks into the soil or returns to the air, and only a little reaches the drain.</span>
+        <img id="gGray" class="lay" src="img/hero_paved.webp" width="1600" height="1000" alt="" decoding="async" fetchpriority="high">
+        <img id="gGreen" class="lay" src="img/hero_green.webp" width="1600" height="1000" alt="" decoding="async" style="opacity:0">
+        <svg class="ov" viewBox="0 0 1600 1000" aria-hidden="true">
+          <defs>
+            <clipPath id="skyClip"><rect x="0" y="0" width="1600" height="640"/></clipPath>
+          </defs>
+          <g id="drops" clip-path="url(#skyClip)"></g>
+          <g id="flowPaved">
+            <path class="fl" d="M270 195 L281 196"/>
+            <path class="fl" d="M342 202 L353 203 L364 205 L375 206 L386 207 L397 208 L408 209 L420 210 L431 212 L442 213 L454 214 L465 215 L474 217 L480 220 L485 224 L490 227 L496 231 L501 234 L505 237"/>
+            <path class="fl" d="M284 231 L297 232 L310 232 L323 232 L336 232 L348 232 L361 233 L374 233 L387 233 L400 233 L413 234 L426 234 L438 234 L451 234 L464 235 L477 235 L488 236 L493 238"/>
+            <path class="fl fp" d="M570 270 L570 282 L571 294 L572 307 L573 319 L573 331 L574 343 L575 355 L575 367 L576 379 L577 390 L578 402 L578 414 L579 425 L580 436 L580 448 L581 459 L582 470 L582 481 L583 492 L584 504 L584 514 L585 525 L585 536 L586 547 L587 558 L587 568 L592 576 L604 577 L616 578 L629 578 L640 578 L652 576 L663 574 L674 572 L684 570 L695 568 L706 566 L710 566"/>
+            <path class="fl" d="M658 665 L665 662"/>
+            <path class="fl" d="M708 646 L718 642 L729 638 L739 634 L750 630 L760 627 L770 623 L780 619 L790 615 L800 612 L810 608 L819 604 L828 599 L836 595 L844 591 L852 586 L860 582 L868 578 L876 574 L884 570 L892 565 L902 563 L912 561 L915 560"/>
+            <path class="fl" d="M938 555 L948 553 L959 551 L969 549 L980 547 L990 545 L1001 543 L1011 541 L1021 540 L1032 538 L1042 536 L1052 534 L1062 532 L1072 530 L1082 528 L1092 526 L1102 525 L1112 523 L1122 521 L1132 519 L1142 517 L1151 516 L1161 514 L1171 512 L1180 510 L1190 508 L1200 507 L1209 505 L1219 503 L1228 501 L1238 500"/>
+            <path class="fl" d="M640 634 L651 631 L655 630"/>
+            <path class="fl" d="M707 615 L718 612 L729 609 L740 606 L751 603 L762 600 L772 597 L783 594 L794 592 L804 588 L814 585 L824 582 L834 578 L843 575 L853 572 L862 569 L872 566 L881 562 L891 560 L901 558 L911 556 L922 554 L932 552 L942 550 L952 548 L963 547 L973 545 L984 543 L994 541 L1004 539 L1015 537 L1025 535 L1035 533 L1045 532 L1055 530 L1066 528 L1076 526 L1086 524 L1096 522 L1105 520 L1115 519 L1125 517 L1135 515 L1145 513 L1154 512 L1164 510 L1174 508 L1184 506 L1193 504 L1203 503 L1212 501 L1222 499 L1231 498 L1234 497"/>
+            <path class="fl" d="M621 602 L633 600 L645 598 L657 596 L668 593 L672 593"/>
+            <path class="fl" d="M688 590 L700 588 L711 586 L723 584 L734 582 L746 579 L757 577 L768 575 L780 573 L791 571 L802 569 L813 567 L824 565 L835 563 L846 561 L857 559 L868 557 L879 555 L890 554 L900 552 L911 551 L921 550 L932 548 L942 546 L953 545 L963 543 L974 541 L984 539 L994 537 L1005 535 L1015 533 L1025 531 L1035 530 L1045 528 L1055 526 L1065 524 L1075 522 L1085 520 L1095 519 L1105 517 L1115 515 L1125 513 L1135 511 L1144 510 L1154 508 L1164 506 L1173 504 L1183 503 L1192 501 L1202 499 L1212 497 L1221 496 L1230 494"/>
+            <path class="fl" d="M636 571 L648 570 L660 568 L672 567 L683 566"/>
+            <path class="fl" d="M691 565 L703 564 L714 562 L726 561 L737 560 L749 559 L760 558 L772 556 L783 555 L795 555 L807 554 L819 553 L831 552 L843 552 L854 551 L866 550 L878 549 L889 548 L900 548 L911 546 L922 546 L933 545 L943 543 L954 541 L964 539 L974 537 L984 535 L995 533 L1005 532 L1015 530 L1025 528 L1036 526 L1046 524 L1056 522 L1066 520 L1076 519 L1086 517 L1095 515 L1105 513 L1115 512 L1125 510 L1135 508 L1144 506 L1154 504 L1164 503 L1173 501 L1183 499 L1192 498 L1202 496 L1211 494 L1221 492 L1227 491"/>
+            <path class="fl" d="M593 547 L603 544 L613 540 L623 537 L633 534 L642 530 L652 527 L662 524 L671 521 L681 518 L690 515 L699 511 L709 508 L718 505 L727 502 L736 499 L743 495 L751 492 L759 488 L766 485 L774 481 L781 478 L789 474 L796 471 L804 467 L812 465 L821 463 L824 462"/>
+            <path class="fl" d="M849 458 L858 456 L868 454 L877 453 L887 451 L896 450 L906 448 L916 447 L925 445 L934 444 L944 442 L953 440 L962 439 L972 438 L981 436 L990 434 L1000 433 L1009 432 L1018 430 L1027 428 L1036 427 L1045 426 L1048 425"/>
+            <path class="fl" d="M1099 417 L1108 415 L1116 414 L1125 412"/>
+            <path class="fl" d="M592 517 L602 514 L612 512 L622 509 L633 507 L643 504 L653 502 L663 500 L673 497 L683 495 L692 492 L702 490 L712 488 L722 485 L731 483 L740 480 L749 477 L758 474 L767 472 L776 469 L784 467 L793 464 L802 461 L812 460 L821 459 L827 458"/>
+            <path class="fl" d="M846 455 L856 453 L865 452 L875 450 L884 449 L894 447 L903 446 L913 444 L922 442 L932 441 L941 439 L950 438 L960 436 L969 435 L978 433 L987 432 L997 430 L1006 429 L1015 427 L1024 426 L1033 424 L1042 423 L1048 422"/>
+            <path class="fl" d="M1096 414 L1104 413 L1113 411 L1122 410"/>
+            <path class="fl" d="M588 491 L599 489 L610 487 L620 486 L631 484 L641 482 L652 480 L662 479 L673 477 L683 475 L694 474 L704 472 L714 470 L724 469 L735 467 L745 465 L755 464 L765 462 L775 461 L785 459 L795 457 L804 456 L814 455 L824 454 L834 453 L843 452 L853 451 L863 449 L872 448 L882 446 L891 444 L901 443 L910 441 L920 440 L929 438 L938 437 L948 435 L957 434 L966 432 L975 431 L984 429 L994 428 L1003 426 L1012 425 L1021 423 L1030 422 L1039 420 L1048 419 L1051 418"/>
+            <path class="fl" d="M1090 412 L1098 411 L1107 409 L1116 408 L1119 408"/>
+            <path class="fl" d="M588 467 L599 466 L609 465 L616 465"/>
+            <path class="fl" d="M624 464 L634 463 L644 462 L655 461 L666 460 L676 459 L686 458 L697 457 L707 457 L714 456"/>
+            <path class="fl" d="M725 456 L735 455 L746 455 L756 454 L766 454 L777 453 L787 453 L797 452 L807 451 L817 451 L827 450 L837 449 L847 448 L857 447 L866 445 L876 444 L885 442 L895 441 L904 439 L914 438 L923 436 L932 435 L942 433 L951 432 L960 430 L970 429 L979 427 L988 426 L997 424 L1006 423 L1015 421 L1024 420 L1033 418 L1042 417 L1048 416"/>
+            <path class="fl" d="M1084 410 L1092 409 L1101 407 L1110 406 L1116 405"/>
+            <path class="fl" d="M588 445 L598 445 L605 444"/>
+            <path class="fl" d="M724 444 L734 445 L745 445 L755 446 L765 446 L776 447 L786 447 L797 447 L807 447 L817 447 L828 446 L838 446 L848 445 L857 444 L867 442 L876 440 L886 439 L895 437 L905 436 L914 434 L923 433 L933 431 L942 430 L951 428 L960 427 L970 425 L979 424 L988 422 L997 421 L1006 420 L1015 418 L1024 417 L1033 415 L1042 414 L1051 412 L1057 411"/>
+            <path class="fl" d="M1068 410 L1077 408 L1086 407 L1095 405 L1104 404 L1112 402"/>
+            <path class="fl" d="M586 431 L596 431 L606 431"/>
+            <path class="fl" d="M630 431 L640 432 L651 432 L661 432 L671 432 L682 432"/>
+            <path class="fl" d="M724 437 L734 438 L744 439 L754 440 L764 441 L774 442 L784 444 L794 444 L804 444 L808 444"/>
+            <path class="fl" d="M822 444 L832 444 L843 444 L852 442 L862 440 L871 439 L881 437 L890 436 L900 434 L909 433 L918 431 L928 430 L937 428 L946 427 L955 425 L964 424 L974 422 L983 421 L992 420 L1001 418 L1010 417 L1019 415 L1028 414 L1037 412 L1046 411 L1054 410 L1063 408 L1072 407 L1081 405 L1090 404 L1098 402 L1107 401 L1110 401"/>
+            <path class="fl" d="M998 599 L1009 597 L1020 595 L1031 593 L1042 591 L1052 588 L1063 586 L1074 584 L1084 582 L1095 580 L1106 578 L1116 576 L1127 574 L1137 572 L1148 570 L1158 568 L1168 566 L1179 564 L1189 562 L1199 560 L1209 558 L1219 556 L1230 554 L1240 552 L1250 550 L1260 548 L1269 546 L1279 544 L1289 542 L1292 542"/>
+            <path class="fl" d="M1000 574 L1011 572 L1022 570 L1032 568 L1043 566 L1053 564 L1064 562 L1074 560 L1085 558 L1095 556 L1105 554 L1116 552 L1126 550 L1136 548 L1146 546 L1156 545 L1166 543 L1176 541 L1186 539 L1196 537 L1206 535 L1216 533 L1226 531 L1236 530 L1246 528 L1256 526 L1265 524 L1268 523"/>
+            <path class="fl" d="M920 505 L930 504 L940 502 L950 500 L960 498 L970 497 L980 495 L990 493 L1000 492 L1009 490 L1019 488 L1029 486 L1038 485 L1048 483 L1058 481 L1067 480 L1077 478 L1086 476 L1096 475 L1105 473 L1115 471 L1124 470 L1133 468 L1142 467 L1152 465 L1161 463 L1170 462 L1179 460 L1185 459"/>
+            <path class="fl" d="M910 476 L920 475 L930 473 L940 471 L949 470 L959 468 L969 466 L978 465 L988 463 L997 462 L1007 460 L1016 458 L1026 457 L1035 455 L1044 454 L1054 452 L1063 450 L1072 449 L1082 447 L1091 446 L1100 444 L1109 443 L1118 441 L1127 440 L1136 438 L1145 436 L1154 435"/>
+            <path class="fl" d="M863 426 L872 424 L882 423 L891 421 L900 420 L910 418 L919 417 L928 415 L937 414 L947 412 L956 411 L965 410 L974 408 L983 407 L992 405 L1001 404 L1010 402 L1019 401 L1028 400 L1037 398 L1045 397 L1054 396 L1063 394 L1072 393 L1080 391 L1089 390 L1095 389"/>
+            <path class="fl" d="M810 412 L819 410 L828 409 L838 408 L847 406 L856 405 L865 403 L874 402 L883 401 L892 399 L901 398 L910 396 L919 395 L928 394 L937 392 L946 391 L954 390 L963 388 L972 387 L981 386 L990 384 L998 383 L1007 382 L1015 380 L1024 379 L1033 378 L1041 376 L1050 375 L1058 374 L1066 372 L1072 371"/>
+            <path class="fl" d="M789 394 L799 392 L808 391 L817 390 L826 388 L835 387 L844 386 L853 384 L862 383 L870 382 L879 380 L888 379 L897 378 L906 376 L914 375 L923 374 L932 372 L940 371 L949 370 L958 368 L966 367 L975 366 L983 365 L992 363 L1000 362 L1008 361 L1017 360 L1025 358 L1034 357 L1042 356 L1050 354"/>
+            <path class="fl" d="M1376 495 L1367 497 L1358 499 L1348 500 L1339 502 L1336 503"/>
+            <path class="fl" d="M1327 505 L1317 506 L1308 508 L1305 509"/>
+            <path class="fl" d="M1278 428 L1270 429 L1261 430 L1252 432 L1243 434 L1234 435 L1226 437 L1217 438 L1211 439"/>
+            <path class="fl" d="M1206 378 L1198 379 L1189 380 L1181 382 L1172 383 L1164 384 L1156 386 L1147 387 L1142 388"/>
+            <path class="fl" d="M1153 341 L1145 342 L1137 343 L1129 345 L1121 346 L1113 347 L1105 348 L1096 350 L1091 350"/>
+            <path class="fl fg" d="M1059 347 L1063 350 L1067 354 L1072 357 L1076 360 L1081 364 L1085 367 L1090 370 L1094 374 L1099 378 L1104 381 L1108 385 L1113 388 L1118 392 L1122 396 L1127 399 L1132 403 L1137 407 L1142 410 L1147 414 L1152 418 L1157 422 L1163 426 L1168 430 L1173 434 L1178 438 L1184 442 L1189 446 L1195 450 L1200 454 L1206 459 L1211 463 L1217 467 L1223 472 L1228 476 L1234 480 L1240 485 L1246 490 L1252 494 L1258 499 L1264 503 L1270 508 L1277 513 L1284 518 L1291 522 L1298 528 L1305 532"/>
+            <path class="fl fp" d="M1332 564 L1331 575 L1330 585 L1328 595 L1327 605 L1325 615 L1324 624 L1322 634 L1321 644 L1319 654 L1322 660 L1331 657 L1341 655 L1351 653 L1360 651 L1370 649 L1380 647 L1389 645 L1398 643 L1408 641 L1411 640"/>
+            <path class="seep" d="M436 757 L446 864"/><path class="seep" d="M470 772 L480 864"/><path class="seep" d="M504 757 L514 864"/>
+          </g>
+          <g id="flowGreen" opacity="0">
+            <path class="fl fg" d="M1059 347 L1063 350 L1067 354 L1072 357 L1076 360 L1081 364 L1085 367 L1090 370 L1094 374 L1099 378 L1104 381 L1108 385 L1113 388 L1118 392 L1122 396 L1127 399 L1132 403 L1137 407 L1142 410 L1147 414 L1152 418 L1157 422 L1163 426 L1168 430 L1173 434 L1178 438 L1184 442 L1189 446 L1195 450 L1200 454 L1206 459 L1211 463 L1217 467 L1223 472 L1228 476 L1234 480 L1240 485 L1246 490 L1252 494 L1258 499 L1264 503 L1270 508 L1277 513 L1284 518 L1291 522 L1298 528 L1305 532"/>
+            <path class="fl fp" d="M1332 564 L1331 575 L1330 585 L1328 595 L1327 605 L1325 615 L1324 624 L1322 634 L1321 644 L1319 654 L1322 660 L1331 657 L1341 655 L1351 653 L1360 651 L1370 649 L1380 647 L1389 645 L1398 643 L1408 641 L1411 640"/>
+            <path class="fl fp" d="M570 270 L570 282 L571 294 L572 307 L573 319 L573 331 L574 343 L575 355 L575 367 L576 379 L577 390 L578 402 L578 414 L579 425 L580 436 L580 448 L581 459 L582 470 L582 481 L583 492 L584 504 L584 514 L585 525 L585 536 L586 547 L587 558 L587 568 L592 576 L604 577 L616 578 L629 578 L638 582 L640 590 L641 595"/>
+            <path class="fl fp" d="M647 604 L658 607 L670 610 L677 612"/>
+            <path class="fl" d="M1102 563 L1113 561 L1123 559 L1133 557 L1144 555 L1154 553 L1164 551 L1174 549 L1184 547 L1194 545 L1204 543 L1214 541 L1224 540 L1234 538 L1244 536 L1254 534 L1263 532 L1273 530 L1276 530"/>
+            <path class="fl" d="M1027 517 L1037 515 L1047 513 L1057 511 L1067 509 L1077 508 L1087 506 L1097 504 L1107 502 L1117 500 L1126 499 L1136 497 L1146 495 L1156 494 L1165 492 L1175 490 L1184 488 L1194 487 L1203 485 L1213 483 L1216 483"/>
+            <path class="fl" d="M978 471 L988 470 L997 468 L1007 466 L1016 465 L1026 463 L1035 461 L1045 460 L1054 458 L1063 457 L1073 455 L1082 454 L1091 452 L1100 450 L1110 449 L1119 447 L1128 446 L1137 444 L1146 443 L1155 441 L1161 440"/>
+            <path class="fl" d="M961 425 L970 424 L979 422 L988 421 L998 420 L1007 418 L1016 416 L1025 415 L1034 414 L1043 412 L1052 411 L1061 409 L1070 408 L1078 406 L1087 405 L1096 404 L1105 402 L1111 401"/>
+            <path class="fl" d="M903 390 L912 389 L920 388 L929 386 L938 385 L947 384 L956 382 L965 381 L973 380 L982 378 L991 377 L999 376 L1008 374 L1017 373 L1025 372 L1034 370 L1042 369 L1051 368 L1059 367 L1065 366"/>
+            <path class="seep" d="M436 757 L446 864"/><path class="seep" d="M470 772 L480 864"/><path class="seep" d="M504 757 L514 864"/>
+            <path class="seep" d="M742 722 L742 880"/><path class="seep" d="M777 737 L777 880"/><path class="seep" d="M812 722 L812 880"/><path class="seep" d="M847 737 L847 880"/><path class="seep" d="M882 722 L882 880"/>
+            <path class="seep" d="M1009 641 L997 814"/><path class="seep" d="M1037 656 L1025 814"/><path class="seep" d="M1065 641 L1053 814"/>
+            <path class="seep" d="M1344 667 L1329 758"/><path class="seep" d="M1388 682 L1373 758"/>
+            <path class="rise" d="M407 175 L398 70"/><path class="rise" d="M437 190 L428 70"/><path class="rise" d="M467 175 L458 70"/>
+            <path class="rise" d="M633 456 L629 341"/><path class="rise" d="M681 471 L677 341"/>
+            <path class="rise" d="M1268 190 L1281 90"/><path class="rise" d="M1294 205 L1307 90"/><path class="rise" d="M1320 190 L1333 90"/>
+          </g>
+          <text id="lRun" class="t-w" x="1041" y="549" text-anchor="middle">Runoff to drain</text>
+          <text x="1300" y="723" text-anchor="end">Storm drain</text>
+          <text class="minor" x="346" y="878" text-anchor="middle">Topsoil</text>
+          <text class="minor" x="1191" y="801" text-anchor="middle">Subsoil</text>
+          <text class="minor" x="1180" y="890" text-anchor="middle">Sand and gravel</text>
+          <text class="t-w" x="1174" y="945" text-anchor="middle">Groundwater</text>
+          <g id="lGreen" opacity="0">
+            <text id="lGr" class="t-p minor" x="240" y="202" text-anchor="end">Green roof</text>
+            <text id="lEt" class="t-p" x="449" y="88" text-anchor="start">Back to the air</text>
+            <text id="lRg" class="t-p" x="662" y="528" text-anchor="middle">Rain garden</text>
+            <text class="t-p minor" x="914" y="424" text-anchor="middle">Permeable paving</text>
+            <text class="t-p minor" x="1360" y="177" text-anchor="start">Street tree</text>
+            <text id="lInf" x="788" y="840" text-anchor="end">Soaks in</text>
+          </g>
+        </svg>
+      </div>
+<!-- hero:end -->
+      <figcaption class="caption" id="sceneCap" aria-live="polite">Paved street: roofs and pavement shed almost every drop, so the drain carries most of the storm.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="words" id="words" aria-labelledby="wordsTitle">
+  <div class="wrap">
+    <h2 id="wordsTitle">Nine words you'll need</h2>
+    <dl>
+      <div><dt>Runoff</dt><dd>Rain that flows over the ground surface because it cannot soak in. Roofs and pavement greatly increase its volume and speed (<a class="cite" href="#ref-epanps">U.S. EPA, n.d.-b</a>).</dd></div>
+      <div><dt>Infiltration</dt><dd>Water soaking down into the soil. Some of it recharges the groundwater (<a class="cite" href="#ref-epa2021a">U.S. EPA, 2021a</a>).</dd></div>
+      <div><dt>Evapotranspiration</dt><dd>Water returned to the air, the sum of evaporation and transpiration by plants (<a class="cite" href="#ref-epa2021a">U.S. EPA, 2021a</a>).</dd></div>
+      <div><dt>Impervious surface</dt><dd>A surface that does not let rain soak into the ground, such as a roof, road, or parking lot (<a class="cite" href="#ref-epanps">U.S. EPA, n.d.-b</a>).</dd></div>
+      <div><dt>Effective impervious area</dt><dd>Hard surface that drains straight to a stream through gutters and pipes. How efficiently drainage links paving to streams helps explain how badly the streams are damaged (<a class="cite" href="#ref-walsh2005">Walsh et al., 2005</a>).</dd></div>
+      <div><dt>Peak flow</dt><dd>The highest flow a storm produces at one point. Paving makes the peak higher and brings it sooner (<a class="cite" href="#ref-shuster2005">Shuster et al., 2005</a>).</dd></div>
+      <div><dt>Curve number</dt><dd>A rating from about 30 to 100 of how much of a storm a surface turns into runoff. Higher means more runoff (<a class="cite" href="#ref-tr55">USDA SCS, 1986</a>).</dd></div>
+      <div><dt>Treatment train</dt><dd>Several practices placed in series, such as a swale feeding a rain garden. Trains remove pollutants more consistently than single practices (<a class="cite" href="#ref-osman2020">Osman et al., 2020</a>; <a class="cite" href="#ref-epa2021b">U.S. EPA, 2021b</a>).</dd></div>
+      <div><dt>Hot spot</dt><dd>A site such as a gas station whose runoff is far more contaminated than typical stormwater. Practices that soak water into the ground are lined or kept away from it (<a class="cite" href="#ref-epa2021a">U.S. EPA, 2021a</a>).</dd></div>
+    </dl>
+  </div>
+</section>
+
+<section class="band" id="budget" aria-labelledby="budgetTitle">
+  <div class="wrap">
+    <div class="btext">
+      <h2 id="budgetTitle">Paving the ground turns soaking rain into running water</h2>
+      <p>As roofs and roads cover more of a watershed, less rain soaks in or returns to the air, and more of it runs off. Switch between the two to watch the shares shift.<span id="scrollHint" hidden> On a wide screen, you can also scroll through this section.</span></p>
+      <div class="stages" id="stages" role="group" aria-label="Share of hard surface"></div>
+      <p class="stage-note" id="stageNote" aria-live="polite"></p>
+    </div>
+    <div class="bars" id="bars"></div>
+    <div class="bnotes">
+      <p class="small">Shares come from the U.S. Environmental Protection Agency's water-budget figure for natural ground and for ground that is 75 to 100 percent hard surface (<a class="cite" href="#ref-epa2003">U.S. EPA, 2003</a>). Real values depend on climate, soil, and slope. The figure describes the water budget across many storms, while the block lab below models one storm, so the lab's runoff shares run higher.</p>
+      <p>Streams suffer long before a watershed is fully paved. In lowland streams of western Washington, damage became readily visible at about 10 percent effective impervious area, and sensitive waters declined at even lower levels (<a class="cite" href="#ref-booth1997">Booth &amp; Jackson, 1997</a>). A review of 65 later studies confirmed that stream health falls as impervious cover rises, with caveats on how far that rule can be applied (<a class="cite" href="#ref-schueler2009">Schueler et al., 2009</a>).</p>
+    </div>
+  </div>
+</section>
+
+<section class="problem" id="problem" aria-labelledby="probTitle">
+  <div class="wrap">
+    <div>
+      <h2 id="probTitle">Runoff causes four kinds of trouble</h2>
+      <div class="points"><div class="lead">
+        <h3>Floods arrive bigger and sooner</h3>
+        <p>Paving shortens the time between the start of rain and the runoff peak, and it raises both the peak and the total volume of runoff (<a class="cite" href="#ref-shuster2005">Shuster et al., 2005</a>). Streams in paved catchments rise and fall faster, a pattern called a flashier hydrograph (<a class="cite" href="#ref-walsh2005">Walsh et al., 2005</a>). Detention ponds designed for a single design storm fell well short of their goals when their performance was modeled over long rainfall records (<a class="cite" href="#ref-booth1997">Booth &amp; Jackson, 1997</a>).</p>
+      </div></div>
+      <svg class="hydro" viewBox="0 0 560 330" role="img" aria-labelledby="hydTitle hydDesc">
+        <title id="hydTitle">Flow at a stream after the same storm, before and after paving</title>
+        <desc id="hydDesc">Before paving, flow rises slowly to a low peak. After paving, flow rises quickly to a much higher peak and falls quickly.</desc>
+        <g fill="var(--water)" opacity=".5"><rect x="70" y="20" width="14" height="30"/><rect x="88" y="20" width="14" height="48"/><rect x="106" y="20" width="14" height="38"/><rect x="124" y="20" width="14" height="18"/></g>
+        <text x="146" y="40">Storm</text>
+        <path d="M50 290 H540" stroke="var(--ink)" stroke-width="2"/>
+        <path d="M50 290 V80" stroke="var(--ink)" stroke-width="2"/>
+        <text x="460" y="316">Time</text>
+        <text x="58" y="96">Flow</text>
+        <path d="M52 286 C150 284 210 226 285 214 S420 262 538 280" fill="none" stroke="var(--soil)" stroke-width="4"/>
+        <path d="M52 286 C110 284 140 100 182 98 S240 258 330 280 L538 284" fill="none" stroke="var(--water)" stroke-width="5"/>
+        <text x="196" y="84" style="fill:var(--water)">After paving: higher and sooner</text>
+        <text x="300" y="196" style="fill:var(--soil)">Before: lower and later</text>
+      </svg>
+      <p class="small">The curves show the shape of the change and are not drawn from data.</p>
+    </div>
+    <div class="side">
+      <div>
+        <h3>Runoff carries pollution</h3>
+        <p>Runoff picks up sediment, oil and grease, pesticides and fertilizers, bacteria from pet waste, road salt, heavy metals, and heat from hot pavement (<a class="cite" href="#ref-epanps">U.S. EPA, n.d.-b</a>). Metal roofs and walls, vehicles, and airborne dust are among the major sources (<a class="cite" href="#ref-muller2020">Müller et al., 2020</a>). One tire chemical, 6PPD-quinone, reaches roadway runoff and urban creeks at concentrations that kill migrating coho salmon (<a class="cite" href="#ref-tian2021">Tian et al., 2021</a>).</p>
+      </div>
+      <div>
+        <h3>Streams lose their life</h3>
+        <p>Streams draining cities show a consistent set of symptoms known as the urban stream syndrome. Their flows turn flashier, nutrients and contaminants rise, channels change shape, and fewer species survive (<a class="cite" href="#ref-walsh2005">Walsh et al., 2005</a>). Algae, invertebrate, and fish communities all become less species-rich (<a class="cite" href="#ref-paul2001">Paul &amp; Meyer, 2001</a>). Dry-season base flow also changes, falling in some cities and rising in others, depending on infrastructure such as leaky pipes, on climate, and on geology (<a class="cite" href="#ref-bhaskar2016">Bhaskar et al., 2016</a>).</p>
+      </div>
+      <div>
+        <h3>Sewers overflow</h3>
+        <p>Some cities have combined sewers, which carry rainwater and sewage in one pipe. When runoff exceeds their capacity, untreated stormwater and wastewater flow into nearby waterbodies (<a class="cite" href="#ref-epacso">U.S. EPA, n.d.-a</a>).</p>
+      </div>
+    </div>
+  </div>
+  <div class="wrap">
+    <div class="local">
+      <h3>In Metro Manila and other tropical cities</h3>
+      <ul>
+        <li><b>Storms can dwarf design storms.</b> Tropical Storm Ondoy dropped 347.5 mm of rain on Metro Manila in 6 hours and 448.5 mm in 12 hours in September 2009, the most in the country's forty-year record (<a class="cite" href="#ref-abon2011">Abon et al., 2011</a>). Practices sized for frequent storms, such as the runoff from 25 mm of rain in Maryland (<a class="cite" href="#ref-epa2021a">U.S. EPA, 2021a</a>), fill early in a storm like that, so they ease everyday flooding and cannot replace drains, rivers, and flood control.</li>
+        <li><b>Trash blocks the water's path.</b> In Metro Manila, uncollected waste and litter move during floods and clog canals and waterways (<a class="cite" href="#ref-worldbank2022">World Bank, 2022</a>). Inlets and the sediment traps in front of nature-based solutions need regular clearing for the same reason (<a class="cite" href="#ref-blecken2017">Blecken et al., 2017</a>).</li>
+        <li><b>Standing water breeds mosquitoes.</b> In Salvador, Brazil, ordinary storm drains held water on 49 percent of visits and housed <i>Aedes aegypti</i>, the mosquito that spreads dengue (<a class="cite" href="#ref-paploski2016">Paploski et al., 2016</a>). Nature-based solutions are designed to drain within about 24 to 48 hours (<a class="cite" href="#ref-epa2021a">U.S. EPA, 2021a</a>), and in one U.S. city, counts of <i>Culex</i> mosquitoes after heavy rain did not differ significantly between practices with plants or ponding and those without (<a class="cite" href="#ref-chan2022">A. Y. Chan et al., 2022</a>).</li>
+      </ul>
+    </div>
+  </div>
+  <div class="wrap"><div class="qc" data-items="q1,s1"><h3>Quick check</h3></div></div>
+</section>
+
+<section class="approach" id="approach" aria-labelledby="appTitle">
+  <div class="wrap">
+    <h2 id="appTitle">Cities are learning to keep rain where it falls</h2>
+    <div class="cols2">
+      <div>
+        <p>Fast drainage turned out to be part of the problem. Pipes that deliver runoff efficiently to streams are now seen as the main cause of the urban stream syndrome (<a class="cite" href="#ref-walsh2005">Walsh et al., 2005</a>), and climate change is expected to amplify the extra runoff and heat that cities already produce (<a class="cite" href="#ref-gill2007">Gill et al., 2007</a>).</p>
+        <p>The newer approach manages rain close to where it falls, using or copying natural processes that let water soak in, return to the air, or be reused (<a class="cite" href="#ref-epanps">U.S. EPA, n.d.-b</a>). Its goal is to bring the hydrology of a developed area closer to what it was before development (<a class="cite" href="#ref-eckart2017">Eckart et al., 2017</a>).</p>
+      </div>
+      <div>
+        <p>The idea goes by many local names, including sustainable drainage systems (SuDS), low impact development (LID), water sensitive urban design (WSUD), and green infrastructure (<a class="cite" href="#ref-fletcher2015">Fletcher et al., 2015</a>). China introduced its Sponge City concept in 2014 to tackle urban surface flooding with green and blue spaces (<a class="cite" href="#ref-chan2018">F. K. S. Chan et al., 2018</a>), and launched construction in 30 pilot cities (<a class="cite" href="#ref-wang2017sponge">Li et al., 2017</a>).</p>
+        <p>Nature-based solutions is the broadest of these terms. It covers actions that protect, sustainably manage, or restore ecosystems to meet a societal challenge while benefiting both people and biodiversity (<a class="cite" href="#ref-iucn2016">Cohen-Shacham et al., 2016</a>).</p>
+      </div>
+    </div>
+    <ul class="pats" aria-label="Principles">
+      <li><h3>Work at the source</h3><p>Many small, distributed practices near where runoff starts, alongside green spaces and natural features (<a class="cite" href="#ref-eckart2017">Eckart et al., 2017</a>).</p></li>
+      <li><h3>Chain practices together</h3><p>Practices in series, called a treatment train, remove pollutants more consistently than one practice alone (<a class="cite" href="#ref-osman2020">Osman et al., 2020</a>).</p></li>
+      <li><h3>Expect limits</h3><p>Even in watersheds with many practices, function may not return to its predevelopment state, partly because some paved areas stay untreated (<a class="cite" href="#ref-jefferson2017">Jefferson et al., 2017</a>).</p></li>
+    </ul>
+  </div>
+</section>
+
+<section id="toolkit" aria-labelledby="kitTitle">
+  <div class="wrap">
+    <div class="kit-head">
+      <div>
+        <h2 id="kitTitle">Six ways to give rain somewhere to go</h2>
+        <p>These six practices are common on streets, lots, and roofs. Pick one to see how it works, where it fits, what field studies found, and what can go wrong. Each has a full page with its design checks and sources.</p>
+      </div>
+      <p class="jobs-line">For stormwater, each one does some of five jobs. It <b>slows</b> the flow, <b>stores</b> water for a while, <b>soaks</b> it into the ground, <b>cleans</b> out pollutants, or <b>returns</b> it to the air. The bars beside each solution are a summary judgment of the evidence on its page. Strong means the cited studies show a large, consistent effect, and Some means a real effect that is smaller, variable, or dependent on soil and design.</p>
+    </div>
+    <div class="kit">
+      <div class="tabs" role="tablist" aria-label="Nature-based solutions" id="tabs"></div>
+      <div id="panel" role="tabpanel" tabindex="0"></div>
+    </div>
+    <p class="pages">Each solution also has its own page: <a href="solutions/rain-garden.html">rain gardens</a>, <a href="solutions/bioswale.html">bioswales</a>, <a href="solutions/green-roof.html">green roofs</a>, <a href="solutions/permeable-pavement.html">permeable pavement</a>, <a href="solutions/constructed-wetland.html">constructed wetlands</a>, and <a href="solutions/street-trees.html">street trees and tree pits</a>.</p>
+    <div class="qc" data-items="q3,q4,q5"><h3>Quick check</h3></div>
+  </div>
+</section>
+
+<section class="evidence" id="evidence" aria-labelledby="evTitle">
+  <div class="wrap">
+    <h2 id="evTitle">What the evidence says</h2>
+    <p>Studies of all six practices show cuts in runoff, five show cuts in pollution, and all show clear limits. Each result in the table is tagged as a field measurement, a laboratory test, a model, a review of many studies, or a design value. The patterns below it recur across the studies.</p>
+    <div class="scroll" role="region" aria-labelledby="evCap" tabindex="0">
+    <table class="evtab">
+      <caption id="evCap" class="sr">Reported performance and main limit of six nature-based solutions, with the type of evidence and sources</caption>
+      <thead><tr><th scope="col">Solution</th><th scope="col">Runoff</th><th scope="col">Pollution</th><th scope="col">Main limit</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">Rain garden</th><td data-label="Runoff"><span class="tag">Field</span>Volume cut by 56 percent on average with an underdrain and 89 percent without, across 20 monitored systems (<a class="cite" href="#ref-epa2021a">U.S. EPA, 2021a</a>)</td><td data-label="Pollution"><span class="tag">Field</span>98, 99, and 81 percent of zinc, copper, and lead removed over a year at one cell (<a class="cite" href="#ref-hunt2006">Hunt, Jarrett, et al., 2006</a>)</td><td data-label="Main limit">Clogs under heavy sediment, and rich soil mixes can leak phosphorus (<a class="cite" href="#ref-epa2021a">U.S. EPA, 2021a</a>; <a class="cite" href="#ref-hunt2006">Hunt, Jarrett, et al., 2006</a>)</td></tr>
+        <tr><th scope="row">Bioswale</th><td data-label="Runoff"><span class="tag">Field</span>All runoff absorbed in half of 52 storms, with little volume cut in large storms (<a class="cite" href="#ref-davis2012swale">Davis et al., 2012</a>)</td><td data-label="Pollution"><span class="tag">Field</span>More than 85 percent of suspended solids removed in grassy highway medians (<a class="cite" href="#ref-barrett1998">Barrett et al., 1998</a>)</td><td data-label="Main limit">Mostly conveys water in big storms, and settled pollutants can wash out (<a class="cite" href="#ref-davis2012swale">Davis et al., 2012</a>; <a class="cite" href="#ref-epa2021b">U.S. EPA, 2021b</a>)</td></tr>
+        <tr><th scope="row">Green roof</th><td data-label="Runoff"><span class="tag">Model</span>19 to 59 percent of yearly rain retained in 30-year simulations, depending on climate (<a class="cite" href="#ref-stovin2013">Stovin et al., 2013</a>)</td><td data-label="Pollution"><span class="tag">Review</span>Fewer metals than conventional roofs, but fertilized roofs can release nutrients (<a class="cite" href="#ref-epa2021c">U.S. EPA, 2021c</a>)</td><td data-label="Main limit">Fills up in large storms, and the roof must carry the saturated weight (<a class="cite" href="#ref-stovin2013">Stovin et al., 2013</a>; <a class="cite" href="#ref-epa2021c">U.S. EPA, 2021c</a>)</td></tr>
+        <tr><th scope="row">Permeable pavement</th><td data-label="Runoff"><span class="tag">Review</span>Runoff cut by 25 to 100 percent, depending on design and site (<a class="cite" href="#ref-epa2021d">U.S. EPA, 2021d</a>)</td><td data-label="Pollution"><span class="tag">Field</span>No motor oil in water passing through, against 89 percent of asphalt runoff samples (<a class="cite" href="#ref-brattebo2003">Brattebo &amp; Booth, 2003</a>)</td><td data-label="Main limit">Fine sediment clogs the surface and needs vacuum sweeping (<a class="cite" href="#ref-bean2007">Bean et al., 2007</a>; <a class="cite" href="#ref-epa2021d">U.S. EPA, 2021d</a>)</td></tr>
+        <tr><th scope="row">Constructed wetland</th><td data-label="Runoff"><span class="tag">Design</span>Storage above the permanent pool can be designed to cut flood peaks (<a class="cite" href="#ref-epa2021e">U.S. EPA, 2021e</a>)</td><td data-label="Pollution"><span class="tag">Field</span>Median suspended solids cut from 38.9 to 12.0 mg/L and E. coli from 780 to 170 per 100 mL (<a class="cite" href="#ref-epa2021e">U.S. EPA, 2021e</a>)</td><td data-label="Main limit">Takes 3 to 5 percent of the land that drains to it, and can breed mosquitoes (<a class="cite" href="#ref-epa2021e">U.S. EPA, 2021e</a>; <a class="cite" href="#ref-hunt2006mosq">Hunt, Apperson, et al., 2006</a>)</td></tr>
+        <tr><th scope="row">Street trees</th><td data-label="Runoff"><span class="tag">Field</span>15 and 27 percent of winter rain caught by the canopies of two mature trees (<a class="cite" href="#ref-xiao2000">Xiao et al., 2000</a>)</td><td data-label="Pollution">Not yet measured directly, and research gaps remain (<a class="cite" href="#ref-kuehler2017">Kuehler et al., 2017</a>)</td><td data-label="Main limit">Small across a whole county, 1.1 percent of yearly rain in Sacramento (<a class="cite" href="#ref-xiao1998">Xiao et al., 1998</a>)</td></tr>
+      </tbody>
+    </table>
+    </div>
+    <ul class="pats" aria-label="Patterns across the studies">
+      <li><h3>Big storms overwhelm them</h3><p>Performance falls as storms grow, in rain gardens (<a class="cite" href="#ref-li2009">Li et al., 2009</a>), swales (<a class="cite" href="#ref-davis2012swale">Davis et al., 2012</a>), green roofs (<a class="cite" href="#ref-stovin2013">Stovin et al., 2013</a>), and tree canopies (<a class="cite" href="#ref-kuehler2017">Kuehler et al., 2017</a>). Practices are usually sized for a frequent storm, such as the runoff from 25 mm (1 inch) of rain in Maryland, far less than a tropical storm like Ondoy (<a class="cite" href="#ref-epa2021a">U.S. EPA, 2021a</a>).</p></li>
+      <li><h3>Less water means less pollution</h3><p>In most watershed studies, lower pollutant loads came mainly from less runoff, with cleaner runoff playing a smaller part (<a class="cite" href="#ref-jefferson2017">Jefferson et al., 2017</a>). The high metal removals in rain gardens came mostly from a large drop in outflow (<a class="cite" href="#ref-hunt2006">Hunt, Jarrett, et al., 2006</a>).</p></li>
+      <li><h3>Maintenance decides how long they work</h3><p>Once built, many practices are neglected, and the usual result is poor function or failure. Cleaning pretreatment areas and keeping infiltration surfaces open are common tasks for nearly all of them (<a class="cite" href="#ref-blecken2017">Blecken et al., 2017</a>).</p></li>
+      <li><h3>Local conditions change the numbers</h3><p>Green roof retention varied threefold between UK climates (<a class="cite" href="#ref-stovin2013">Stovin et al., 2013</a>), and rain gardens lost far more water in summer than in winter (<a class="cite" href="#ref-hunt2006">Hunt, Jarrett, et al., 2006</a>). Most studies come from temperate climates, and tropical data are still limited (<a class="cite" href="#ref-chaves2026">Chaves et al., 2026</a>).</p></li>
+    </ul>
+    <div class="remember">
+      <h3>Five things to remember</h3>
+      <ol>
+        <li>Paving turns soaking rain into runoff. About 10 percent of the rain runs off natural ground, against about 55 percent on ground that is 75 to 100 percent paved (<a class="cite" href="#ref-epa2003">U.S. EPA, 2003</a>).</li>
+        <li>Runoff from paved land peaks higher and sooner, carries pollution, and damages streams (<a class="cite" href="#ref-shuster2005">Shuster et al., 2005</a>; <a class="cite" href="#ref-walsh2005">Walsh et al., 2005</a>).</li>
+        <li>Nature-based solutions manage rain close to where it falls, by letting it soak in, return to the air, or be reused (<a class="cite" href="#ref-epanps">U.S. EPA, n.d.-b</a>).</li>
+        <li>They handle frequent storms well and large storms poorly (<a class="cite" href="#ref-li2009">Li et al., 2009</a>; <a class="cite" href="#ref-stovin2013">Stovin et al., 2013</a>).</li>
+        <li>Upkeep decides how long they keep working (<a class="cite" href="#ref-blecken2017">Blecken et al., 2017</a>).</li>
+      </ol>
+    </div>
+    <div class="qc" data-items="q7,q8"><h3>Quick check</h3></div>
+  </div>
+</section>
+
+<section id="lab" aria-labelledby="labTitle" style="border-top:1px solid var(--line)">
+  <div class="wrap">
+    <div class="lab-head">
+      <h2 id="labTitle">Retrofit a city block</h2>
+      <p>Pick a surface and paint the squares. Then change the storm and the soil, and see how much rain leaves the block through the drain. Each square is 10 m by 10 m, so the sample block covers 4,800 square meters. Runoff is calculated with the curve number method (<a class="cite" href="#ref-tr55">USDA SCS, 1986</a>).</p>
+    </div>
+    <div class="predict" id="predict">
+      <h3>Predict first</h3>
+      <div id="pAsk">
+        <p>The block starts as a downtown block: 96 percent roofs and paving, on loamy soil. In a 50 mm storm, what share of the rain do you think leaves through the drain?</p>
+        <div class="range"><input type="range" id="guess" min="0" max="100" step="5" value="50" aria-label="Your guess, percent of rain that leaves through the drain"><output id="guessOut" for="guess">50%</output></div>
+        <div class="row" style="margin-top:8px"><button type="button" class="btn" id="lockGuess">Lock in my guess</button><button type="button" class="btn quiet" id="skipGuess">Skip and show results</button></div>
+      </div>
+      <div id="pSay" hidden><p id="pText" aria-live="polite"></p><button type="button" class="btn quiet" id="predictAgain">Predict again</button></div>
+    </div>
+    <div class="lab">
+      <div>
+        <div class="palette" id="palette" role="radiogroup" aria-label="Surface to paint"></div>
+        <div class="grid" id="grid" role="grid" aria-label="City block, 6 rows by 8 columns. Use the arrow keys to move and Enter to paint."></div>
+        <p class="gate" id="gateNote">Lock in a guess above, or skip it, to start painting the block.</p>
+        <p class="live" id="liveRun" aria-hidden="true"><span id="liveP"></span> <span id="liveCh"></span></p>
+        <p class="mix" id="mix"></p>
+        <div class="lab-tools"><button type="button" class="btn" id="undo" disabled>Undo last change</button></div>
+        <div class="lab-actions">
+          <span class="small">Start from:</span>
+          <button type="button" class="btn quiet" data-preset="downtown">Downtown</button>
+          <button type="button" class="btn quiet" data-preset="suburb">Suburb</button>
+          <button type="button" class="btn quiet" data-preset="green">Green retrofit</button>
+          <button type="button" class="btn quiet" data-preset="grass">Open grass</button>
+        </div>
+        <p class="small" style="margin-top:12px">New student on this computer? <button type="button" class="btn quiet" data-fresh>Start fresh</button></p>
+      </div>
+      <div>
+        <div class="ctl">
+          <div>
+            <label for="rain">Storm rainfall</label>
+            <div class="range"><input type="range" id="rain" min="10" max="500" step="5" value="50"><output id="rainOut" for="rain">50 mm</output></div>
+            <p class="small" style="margin:8px 0 0"><button type="button" class="btn quiet" id="ondoy">Try an Ondoy-sized storm, 450 mm</button> Ondoy dropped 448.5 mm on Metro Manila in 12 hours (<a class="cite" href="#ref-abon2011">Abon et al., 2011</a>).</p>
+          </div>
+          <fieldset>
+            <legend>Soil under the block</legend>
+            <div class="soils" id="soils"></div>
+          </fieldset>
+        </div>
+        <p class="hold" id="resHold">Lock in a guess above, or skip it, to see the results.</p>
+        <div class="result" id="res" aria-live="polite" hidden>
+          <div class="big" id="rPct">0%</div>
+          <p class="say">of the rain leaves the block through the drain</p>
+          <p class="small" id="rVol"></p>
+          <div class="rbars" id="rbars"></div>
+          <p class="ref" id="rRef"></p>
+          <p class="small" id="customNote" hidden>Using your own storage values. Reset them under "How the lab calculates runoff."</p>
+        </div>
+        <div class="chal" id="chal">
+          <h3>Challenge: retrofit downtown for a 100 mm storm</h3>
+          <p>Get runoff under 20 percent while changing as few squares as possible. Keep the rain at 100 mm, the soil loamy, and the storage values at their starting numbers.</p>
+          <div class="row"><button type="button" class="btn" id="chStart">Start the challenge</button><button type="button" class="btn quiet" id="chCopy" hidden>Copy my result</button></div>
+          <p class="chstat" id="chStat" aria-live="polite" style="margin-top:10px"></p>
+        </div>
+      </div>
+    </div>
+    <div class="worked">
+      <h3>A worked example with one paved square in a 50 mm storm</h3>
+      <p>The curve number method needs four quantities, all as depths in millimeters. P is the storm rainfall, S is the most water the surface could retain, I<sub>a</sub> is the initial abstraction (rain caught before any runoff starts), and Q is the runoff. A roof or street has a curve number (CN) of 98 (<a class="cite" href="#ref-tr55">USDA SCS, 1986</a>).</p>
+      <p class="eq"><span>S = 25400 / 98 − 254 = 5.18 mm</span><span>I<sub>a</sub> = 0.2 × 5.18 = 1.04 mm</span><span>Q = (50 − 1.04)² / (50 − 1.04 + 5.18) = 44.3 mm</span></p>
+      <p>So 44.3 of the 50 mm runs off, and the surface holds back only 5.7 mm. On a 100 m² square that is 4.43 m³ of runoff.</p>
+    </div>
+    <details id="how">
+      <summary>How the lab calculates runoff</summary>
+      <p>Lawns, trees, roofs, and pavement use the SCS curve number method from the U.S. Department of Agriculture's TR-55 (1986). A higher curve number means more runoff. Each square is calculated on its own, then the squares are added up.</p>
+      <p class="eq"><span>S = 25400 / CN − 254</span><span>I<sub>a</sub> = 0.2 S</span><span>Q = (P − I<sub>a</sub>)² / (P − I<sub>a</sub> + S) when P &gt; I<sub>a</sub>, otherwise Q = 0</span><span>(all depths in mm)</span></p>
+      <p>TR-55 sorts soils into four hydrologic groups by how fast they take in water. Group A covers sands, loamy sands, and sandy loams, B covers silt loams and loams, C covers sandy clay loams, and D covers clay loams, silty clay loams, sandy clays, silty clays, and clays (<a class="cite" href="#ref-tr55">USDA SCS, 1986</a>). The lab names each group after one of its textures.</p>
+      <div class="scroll">
+      <table class="cntable">
+        <thead><tr><th>Surface</th><th>Sandy (A)</th><th>Loamy (B)</th><th>Sandy clay loam (C)</th><th>Clay (D)</th></tr></thead>
+        <tbody>
+          <tr><td>Roof, street, or parking (Table 2-2a)</td><td data-label="Sandy (A)">98</td><td data-label="Loamy (B)">98</td><td data-label="Sandy clay loam (C)">98</td><td data-label="Clay (D)">98</td></tr>
+          <tr><td>Lawn (open space, good condition; Table 2-2a)</td><td data-label="Sandy (A)">39</td><td data-label="Loamy (B)">61</td><td data-label="Sandy clay loam (C)">74</td><td data-label="Clay (D)">80</td></tr>
+          <tr><td>Trees (woods, good condition; Table 2-2c)</td><td data-label="Sandy (A)">30</td><td data-label="Loamy (B)">55</td><td data-label="Sandy clay loam (C)">70</td><td data-label="Clay (D)">77</td></tr>
+        </tbody>
+      </table>
+      </div>
+      <p>The 0.2 in I<sub>a</sub> = 0.2 S is a convention from the method's development. Event data from several hundred plots fit better with 0.05, a change that matters mainly for small storms and low curve numbers (<a class="cite" href="#ref-woodward2003">Woodward et al., 2003</a>). The lab keeps 0.2, as TR-55 does.</p>
+      <p>A tree square uses the curve number for woods in good condition, so it stands for a patch of dense, woodland-like planting. A single street tree in paving does less.</p>
+      <p>The three nature-based features are treated as simple buckets. Each holds a depth of water, and anything beyond that overflows. Runoff from every other square is assumed to flow to the rain gardens. On sandy clay loam and clay, rain gardens and permeable pavement need underdrains (<a class="cite" href="#ref-epa2021a">U.S. EPA, 2021a</a>; <a class="cite" href="#ref-epa2021d">U.S. EPA, 2021d</a>), so the lab sends 44 percent of the water they hold to the drain. That share matches the 56 percent average volume reduction of underdrained bioretention (<a class="cite" href="#ref-epa2021a">U.S. EPA, 2021a</a>), and it sits inside the 29 to 67 percent of rainfall that drained from permeable pavement over clay in one field study (<a class="cite" href="#ref-fassman2010">Fassman &amp; Blackbourn, 2010</a>).</p>
+      <p>The simplifications push the answer both ways. Ignoring water that soaks away during the storm overstates runoff. Assuming that every square drains to a rain garden, that every feature starts the storm empty, and that nothing has clogged understates it, which is how a retrofit block can beat woodland in the lab. This is a teaching model, and real designs need local rainfall data, soil tests, and a qualified engineer.</p>
+      <div class="stor">
+        <label>Green roof storage (mm)<input type="number" id="sG" min="0" max="100" step="1" inputmode="decimal" data-name="Green roof storage" aria-describedby="storMsg"></label>
+        <label>Permeable pavement storage (mm)<input type="number" id="sV" min="0" max="400" step="5" inputmode="decimal" data-name="Permeable pavement storage" aria-describedby="storMsg"></label>
+        <label>Rain garden storage (mm)<input type="number" id="sB" min="0" max="800" step="10" inputmode="decimal" data-name="Rain garden storage" aria-describedby="storMsg"></label>
+      </div>
+      <p class="stormsg" id="storMsg" aria-live="polite"></p>
+      <button type="button" class="btn quiet" id="storReset">Reset to starting values</button>
+      <p class="small">Starting values are illustrative. Green roof 15 mm stands for a thin extensive roof, whose storage depends on the depth and type of its medium (<a class="cite" href="#ref-epa2021c">U.S. EPA, 2021c</a>). Permeable pavement 100 mm assumes a 250 mm stone base, within the range of base depths in U.S. guidance (<a class="cite" href="#ref-epa2021d">U.S. EPA, 2021d</a>), with 40 percent empty space. Rain garden 300 mm is 150 mm of ponding, the shallow end of typical designs (<a class="cite" href="#ref-epa2021a">U.S. EPA, 2021a</a>), plus water held in the soil mix.</p>
+    </details>
+    <div class="qc" data-items="q9,q6,s2"><h3>Quick check</h3></div>
+  </div>
+</section>
+
+<section class="band water" id="fit" aria-labelledby="fitTitle">
+  <div class="wrap">
+    <h2 id="fitTitle">Which solution fits your site?</h2>
+    <p>Every site has limits. Pick the conditions that describe yours, and the options are ranked with the reasons. The ratings summarize the siting limits in the U.S. EPA design fact sheets (<a class="cite" href="#ref-epa2021a">U.S. EPA, 2021a</a>; <a class="cite" href="#ref-epa2021b">U.S. EPA, 2021b</a>; <a class="cite" href="#ref-epa2021c">U.S. EPA, 2021c</a>; <a class="cite" href="#ref-epa2021d">U.S. EPA, 2021d</a>; <a class="cite" href="#ref-epa2021e">U.S. EPA, 2021e</a>) and the tree pit study on the street trees page (<a class="cite" href="#ref-grey2018">Grey et al., 2018</a>).</p>
+    <div class="conds" id="conds" role="group" aria-label="Site conditions"></div>
+    <p class="fitnote" id="fitNote" aria-live="polite"></p>
+    <div class="fits" id="fits" aria-live="polite"></div>
+  </div>
+</section>
+
+<section class="apply" id="apply" aria-labelledby="applyTitle">
+  <div class="wrap">
+    <h2 id="applyTitle">Apply it to a street you know</h2>
+    <p>Pick a street, parking lot, or plaza near your campus or home that floods or stays wet after rain. Use the fit finder to answer the three prompts below; the copied answers include its ranking. Your answers stay in this browser only, and Start fresh clears them on a shared computer.</p>
+    <p class="score" id="score" aria-live="polite"></p>
+    <div class="grid3">
+      <div><label for="ap1">1. Describe the place. What are its surfaces and slope, where does the water go now, and is the nearest inlet blocked, too small, or in the wrong spot?</label><textarea id="ap1" data-k="ap1"></textarea></div>
+      <div><label for="ap2">2. Which two nature-based solutions would you try there, and why do they fit?</label><textarea id="ap2" data-k="ap2"></textarea></div>
+      <div><label for="ap3">3. What could stop each one from working, and how would the design deal with it?</label><textarea id="ap3" data-k="ap3"></textarea></div>
+    </div>
+    <div class="row" style="margin-top:14px"><button type="button" class="btn" id="apCopy">Copy my answers</button><button type="button" class="btn quiet" id="qcCopy">Copy my quick-check results</button><button type="button" class="btn quiet" data-fresh>Start fresh</button><span class="small" id="apMsg" aria-live="polite"></span></div>
+  </div>
+</section>
+
+<section class="band sources" id="sources" aria-labelledby="srcTitle">
+  <div class="wrap">
+    <h2 id="srcTitle">Sources</h2>
+    <p>Factual statements on this page cite the sources below, and each solution page lists its own. Tap a citation to see its source without leaving your place. Links go to each source's DOI or publisher page.</p>
+    <details class="srcs" id="srcList">
+    <summary>Show the full list of sources</summary>
+    <ul class="refs">
+<!-- refs:start -->
+<li id="ref-abon2011">Abon, C. C., David, C. P. C., &amp; Pellejera, N. E. B. (2011). Reconstructing the Tropical Storm Ketsana flood event in Marikina River, Philippines. <i>Hydrology and Earth System Sciences</i>, <i>15</i>(4), 1283–1289. <a href="https://doi.org/10.5194/hess-15-1283-2011">https://doi.org/10.5194/hess-15-1283-2011</a></li>
+<li id="ref-barrett1998">Barrett, M. E., Walsh, P. M., Malina, J. F., &amp; Charbeneau, R. J. (1998). Performance of vegetative controls for treating highway runoff. <i>Journal of Environmental Engineering</i>, <i>124</i>(11), 1121–1128. <a href="https://doi.org/10.1061/(asce)0733-9372(1998)124:11(1121)">https://doi.org/10.1061/(asce)0733-9372(1998)124:11(1121)</a></li>
+<li id="ref-bean2007">Bean, E. Z., Hunt, W. F., &amp; Bidelspach, D. (2007). Field survey of permeable pavement surface infiltration rates. <i>Journal of Irrigation and Drainage Engineering</i>, <i>133</i>(3), 249–255. <a href="https://doi.org/10.1061/(asce)0733-9437(2007)133:3(249)">https://doi.org/10.1061/(asce)0733-9437(2007)133:3(249)</a></li>
+<li id="ref-berland2017">Berland, A., Shiflett, S. A., Shuster, W. D., Garmestani, A. S., Goddard, H. C., Herrmann, D. L., &amp; Hopton, M. E. (2017). The role of trees in urban stormwater management. <i>Landscape and Urban Planning</i>, <i>162</i>, 167–177. <a href="https://doi.org/10.1016/j.landurbplan.2017.02.017">https://doi.org/10.1016/j.landurbplan.2017.02.017</a></li>
+<li id="ref-bhaskar2016">Bhaskar, A. S., Beesley, L., Burns, M. J., Fletcher, T. D., Hamel, P., Oldham, C. E., &amp; Roy, A. H. (2016). Will it rise or will it fall? Managing the complex effects of urbanization on base flow. <i>Freshwater Science</i>, <i>35</i>(1), 293–310. <a href="https://doi.org/10.1086/685084">https://doi.org/10.1086/685084</a></li>
+<li id="ref-blecken2017">Blecken, G.-T., Hunt, W. F., Al-Rubaei, A. M., Viklander, M., &amp; Lord, W. G. (2017). Stormwater control measure (SCM) maintenance considerations to ensure designed functionality. <i>Urban Water Journal</i>, <i>14</i>(3), 278–290. <a href="https://doi.org/10.1080/1573062x.2015.1111913">https://doi.org/10.1080/1573062x.2015.1111913</a></li>
+<li id="ref-booth1997">Booth, D. B., &amp; Jackson, C. R. (1997). Urbanization of aquatic systems: Degradation thresholds, stormwater detection, and the limits of mitigation. <i>Journal of the American Water Resources Association</i>, <i>33</i>(5), 1077–1090. <a href="https://doi.org/10.1111/j.1752-1688.1997.tb04126.x">https://doi.org/10.1111/j.1752-1688.1997.tb04126.x</a></li>
+<li id="ref-brattebo2003">Brattebo, B. O., &amp; Booth, D. B. (2003). Long-term stormwater quantity and quality performance of permeable pavement systems. <i>Water Research</i>, <i>37</i>(18), 4369–4376. <a href="https://doi.org/10.1016/s0043-1354(03)00410-x">https://doi.org/10.1016/s0043-1354(03)00410-x</a></li>
+<li id="ref-chan2022">Chan, A. Y., Kim, H., &amp; Bell, M. L. (2022). <i>Culex</i> mosquitoes at stormwater control measures and combined sewer overflow outfalls after heavy rainfall. <i>Water</i>, <i>14</i>(1), Article 31. <a href="https://doi.org/10.3390/w14010031">https://doi.org/10.3390/w14010031</a></li>
+<li id="ref-chan2018">Chan, F. K. S., Griffiths, J. A., Higgitt, D. L., Xu, S., Zhu, F., Tang, Y.-T., Xu, Y., &amp; Thorne, C. R. (2018). “Sponge City” in China: A breakthrough of planning and flood risk management in the urban context. <i>Land Use Policy</i>, <i>76</i>, 772–778. <a href="https://doi.org/10.1016/j.landusepol.2018.03.005">https://doi.org/10.1016/j.landusepol.2018.03.005</a></li>
+<li id="ref-chaves2026">Chaves, M. T. R., Rodrigues, F. A. P., Elói, W. M., Medeiros, P., Araújo, R. dos S., &amp; Farias, T. R. L. (2026). Bioretention performance under tropical conditions: Experimental analysis of hydrological controls and design implications. <i>Hydrological Processes</i>, <i>40</i>(1), Article e70382. <a href="https://doi.org/10.1002/hyp.70382">https://doi.org/10.1002/hyp.70382</a></li>
+<li id="ref-iucn2016">Cohen-Shacham, E., Walters, G., Janzen, C., &amp; Maginnis, S. (Eds.). (2016). <i>Nature-based solutions to address global societal challenges</i>. IUCN. <a href="https://doi.org/10.2305/IUCN.CH.2016.13.en">https://doi.org/10.2305/IUCN.CH.2016.13.en</a></li>
+<li id="ref-davis2012swale">Davis, A. P., Stagge, J. H., Jamil, E., &amp; Kim, H. (2012). Hydraulic performance of grass swales for managing highway runoff. <i>Water Research</i>, <i>46</i>(20), 6775–6786. <a href="https://doi.org/10.1016/j.watres.2011.10.017">https://doi.org/10.1016/j.watres.2011.10.017</a></li>
+<li id="ref-eckart2017">Eckart, K., McPhee, Z., &amp; Bolisetti, T. (2017). Performance and implementation of low impact development: A review. <i>Science of the Total Environment</i>, <i>607–608</i>, 413–432. <a href="https://doi.org/10.1016/j.scitotenv.2017.06.254">https://doi.org/10.1016/j.scitotenv.2017.06.254</a></li>
+<li id="ref-fassman2010">Fassman, E. A., &amp; Blackbourn, S. (2010). Urban runoff mitigation by a permeable pavement system over impermeable soils. <i>Journal of Hydrologic Engineering</i>, <i>15</i>(6), 475–485. <a href="https://doi.org/10.1061/(asce)he.1943-5584.0000238">https://doi.org/10.1061/(asce)he.1943-5584.0000238</a></li>
+<li id="ref-fletcher2015">Fletcher, T. D., Shuster, W. D., Hunt, W. F., Ashley, R., Butler, D., Arthur, S., Trowsdale, S. A., Barraud, S., Semádeni-Davies, A. F., Bertrand-Krajewski, J.-L., Mikkelsen, P. S., Rivard, G., Uhl, M., Dagenais, D., &amp; Viklander, M. (2015). SUDS, LID, BMPs, WSUD and more: The evolution and application of terminology surrounding urban drainage. <i>Urban Water Journal</i>, <i>12</i>(7), 525–542. <a href="https://doi.org/10.1080/1573062x.2014.916314">https://doi.org/10.1080/1573062x.2014.916314</a></li>
+<li id="ref-gill2007">Gill, S. E., Handley, J. F., Ennos, A. R., &amp; Pauleit, S. (2007). Adapting cities for climate change: The role of the green infrastructure. <i>Built Environment</i>, <i>33</i>(1), 115–133. <a href="https://doi.org/10.2148/benv.33.1.115">https://doi.org/10.2148/benv.33.1.115</a></li>
+<li id="ref-grey2018">Grey, V., Livesley, S. J., Fletcher, T. D., &amp; Szota, C. (2018). Tree pits to help mitigate runoff in dense urban areas. <i>Journal of Hydrology</i>, <i>565</i>, 400–410. <a href="https://doi.org/10.1016/j.jhydrol.2018.08.038">https://doi.org/10.1016/j.jhydrol.2018.08.038</a></li>
+<li id="ref-hunt2006mosq">Hunt, W. F., Apperson, C. S., Kennedy, S. G., Harrison, B. A., &amp; Lord, W. G. (2006). Occurrence and relative abundance of mosquitoes in stormwater retention facilities in North Carolina, USA. <i>Water Science and Technology</i>, <i>54</i>(6–7), 315–321. <a href="https://doi.org/10.2166/wst.2006.625">https://doi.org/10.2166/wst.2006.625</a></li>
+<li id="ref-hunt2006">Hunt, W. F., Jarrett, A. R., Smith, J. T., &amp; Sharkey, L. J. (2006). Evaluating bioretention hydrology and nutrient removal at three field sites in North Carolina. <i>Journal of Irrigation and Drainage Engineering</i>, <i>132</i>(6), 600–608. <a href="https://doi.org/10.1061/(asce)0733-9437(2006)132:6(600)">https://doi.org/10.1061/(asce)0733-9437(2006)132:6(600)</a></li>
+<li id="ref-jefferson2017">Jefferson, A. J., Bhaskar, A. S., Hopkins, K. G., Fanelli, R. M., Avellaneda, P. M., &amp; McMillan, S. K. W. (2017). Stormwater management network effectiveness and implications for urban watershed function: A critical review. <i>Hydrological Processes</i>, <i>31</i>(23), 4056–4080. <a href="https://doi.org/10.1002/hyp.11347">https://doi.org/10.1002/hyp.11347</a></li>
+<li id="ref-kuehler2017">Kuehler, E. A., Hathaway, J. M., &amp; Tirpak, R. A. (2017). Quantifying the benefits of urban forest systems as a component of the green infrastructure stormwater treatment network. <i>Ecohydrology</i>, <i>10</i>(3), Article e1813. <a href="https://doi.org/10.1002/eco.1813">https://doi.org/10.1002/eco.1813</a></li>
+<li id="ref-wang2017sponge">Li, H., Ding, L., Ren, M., Li, C., &amp; Wang, H. (2017). Sponge city construction in China: A survey of the challenges and opportunities. <i>Water</i>, <i>9</i>(9), Article 594. <a href="https://doi.org/10.3390/w9090594">https://doi.org/10.3390/w9090594</a></li>
+<li id="ref-li2009">Li, H., Sharkey, L. J., Hunt, W. F., &amp; Davis, A. P. (2009). Mitigation of impervious surface hydrology using bioretention in North Carolina and Maryland. <i>Journal of Hydrologic Engineering</i>, <i>14</i>(4), 407–415. <a href="https://doi.org/10.1061/(asce)1084-0699(2009)14:4(407)">https://doi.org/10.1061/(asce)1084-0699(2009)14:4(407)</a></li>
+<li id="ref-mcintyre2015">McIntyre, J. K., Davis, J. W., Hinman, C. H., Macneale, K. H., Anulacion, B. F., Scholz, N. L., &amp; Stark, J. D. (2015). Soil bioretention protects juvenile salmon and their prey from the toxic impacts of urban stormwater runoff. <i>Chemosphere</i>, <i>132</i>, 213–219. <a href="https://doi.org/10.1016/j.chemosphere.2014.12.052">https://doi.org/10.1016/j.chemosphere.2014.12.052</a></li>
+<li id="ref-muller2020">Müller, A., Österlund, H., Maršálek, J., &amp; Viklander, M. (2020). The pollution conveyed by urban runoff: A review of sources. <i>Science of the Total Environment</i>, <i>709</i>, Article 136125. <a href="https://doi.org/10.1016/j.scitotenv.2019.136125">https://doi.org/10.1016/j.scitotenv.2019.136125</a></li>
+<li id="ref-osman2020">Osman, M., Takaijudin, H., Yusof, K. W., Goh, H. W., &amp; Ab. Ghani, A. (2020). The use of treatment train for stormwater quality control in urban areas in Malaysia: A short review. <i>IOP Conference Series: Earth and Environmental Science</i>, <i>476</i>, Article 012090. <a href="https://doi.org/10.1088/1755-1315/476/1/012090">https://doi.org/10.1088/1755-1315/476/1/012090</a></li>
+<li id="ref-paploski2016">Paploski, I. A. D., Rodrigues, M. M. S., Mugabe, V. A., Kikuti, M., Tavares, A. S., Reis, M. G., Kitron, U. D., &amp; Ribeiro, G. S. (2016). Storm drains as larval development and adult resting sites for <i>Aedes aegypti</i> and <i>Aedes albopictus</i> in Salvador, Brazil. <i>Parasites &amp; Vectors</i>, <i>9</i>, Article 419. <a href="https://doi.org/10.1186/s13071-016-1705-0">https://doi.org/10.1186/s13071-016-1705-0</a></li>
+<li id="ref-paul2001">Paul, M. J., &amp; Meyer, J. L. (2001). Streams in the urban landscape. <i>Annual Review of Ecology and Systematics</i>, <i>32</i>, 333–365. <a href="https://doi.org/10.1146/annurev.ecolsys.32.081501.114040">https://doi.org/10.1146/annurev.ecolsys.32.081501.114040</a></li>
+<li id="ref-schueler2009">Schueler, T. R., Fraley-McNeal, L., &amp; Cappiella, K. (2009). Is impervious cover still important? Review of recent research. <i>Journal of Hydrologic Engineering</i>, <i>14</i>(4), 309–315. <a href="https://doi.org/10.1061/(asce)1084-0699(2009)14:4(309)">https://doi.org/10.1061/(asce)1084-0699(2009)14:4(309)</a></li>
+<li id="ref-shuster2005">Shuster, W. D., Bonta, J. V., Thurston, H. W., Warnemuende, E. A., &amp; Smith, D. R. (2005). Impacts of impervious surface on watershed hydrology: A review. <i>Urban Water Journal</i>, <i>2</i>(4), 263–275. <a href="https://doi.org/10.1080/15730620500386529">https://doi.org/10.1080/15730620500386529</a></li>
+<li id="ref-stovin2013">Stovin, V. R., Poë, S., &amp; Berretta, C. (2013). A modelling study of long term green roof retention performance. <i>Journal of Environmental Management</i>, <i>131</i>, 206–215. <a href="https://doi.org/10.1016/j.jenvman.2013.09.026">https://doi.org/10.1016/j.jenvman.2013.09.026</a></li>
+<li id="ref-tian2021">Tian, Z., Zhao, H. N., Peter, K. T., Gonzalez, M., Wetzel, J., Wu, C., Hu, X., Prat, J., Mudrock, E., Hettinger, R., Cortina, A. E., Biswas, R. G., Kock, F. V. C., Soong, R., Jenne, A., Du, B., Hou, F., He, H., Lundeen, R. A., . . . Kolodziej, E. P. (2021). A ubiquitous tire rubber–derived chemical induces acute mortality in coho salmon. <i>Science</i>, <i>371</i>(6525), 185–189. <a href="https://doi.org/10.1126/science.abd6951">https://doi.org/10.1126/science.abd6951</a></li>
+<li id="ref-tr55">U.S. Department of Agriculture, Soil Conservation Service. (1986). <i>Urban hydrology for small watersheds</i> (Technical Release 55, 2nd ed.).</li>
+<li id="ref-epacso">U.S. Environmental Protection Agency. (n.d.-a). <i>Combined sewer overflows (CSOs)</i>. Retrieved December 12, 2026. <a href="https://www.epa.gov/npdes/combined-sewer-overflows-csos">https://www.epa.gov/npdes/combined-sewer-overflows-csos</a></li>
+<li id="ref-epanps">U.S. Environmental Protection Agency. (n.d.-b). <i>Nonpoint source: Urban areas</i>. Retrieved December 12, 2026. <a href="https://www.epa.gov/nps/urban-runoff-low-impact-development">https://www.epa.gov/nps/urban-runoff-low-impact-development</a></li>
+<li id="ref-epa2003">U.S. Environmental Protection Agency. (2003). <i>Protecting water quality from urban runoff</i> (EPA 841-F-03-003). Office of Water.</li>
+<li id="ref-epa2021a">U.S. Environmental Protection Agency. (2021a). <i>Stormwater best management practice: Bioretention (rain gardens)</i> (EPA-832-F-21-031L). Office of Water. <a href="https://www.epa.gov/system/files/documents/2021-11/bmp-bioretention-rain-gardens.pdf">https://www.epa.gov/system/files/documents/2021-11/bmp-bioretention-rain-gardens.pdf</a></li>
+<li id="ref-epa2021b">U.S. Environmental Protection Agency. (2021b). <i>Stormwater best management practice: Grassed swales</i> (EPA-832-F-21-031P). Office of Water. <a href="https://www.epa.gov/system/files/documents/2021-11/bmp-grassed-swales.pdf">https://www.epa.gov/system/files/documents/2021-11/bmp-grassed-swales.pdf</a></li>
+<li id="ref-epa2021c">U.S. Environmental Protection Agency. (2021c). <i>Stormwater best management practice: Green roofs</i> (EPA-832-F-21-031R). Office of Water. <a href="https://www.epa.gov/system/files/documents/2021-11/bmp-green-roofs.pdf">https://www.epa.gov/system/files/documents/2021-11/bmp-green-roofs.pdf</a></li>
+<li id="ref-epa2021d">U.S. Environmental Protection Agency. (2021d). <i>Stormwater best management practice: Permeable pavements</i> (EPA-832-F-21-031W). Office of Water. <a href="https://www.epa.gov/system/files/documents/2021-11/bmp-permeable-pavements.pdf">https://www.epa.gov/system/files/documents/2021-11/bmp-permeable-pavements.pdf</a></li>
+<li id="ref-epa2021e">U.S. Environmental Protection Agency. (2021e). <i>Stormwater best management practice: Stormwater wetland</i> (EPA-832-F-21-031AA). Office of Water. <a href="https://www.epa.gov/system/files/documents/2021-11/bmp-stormwater-wetland.pdf">https://www.epa.gov/system/files/documents/2021-11/bmp-stormwater-wetland.pdf</a></li>
+<li id="ref-vanwoert2005">VanWoert, N. D., Rowe, D. B., Andresen, J. A., Rugh, C. L., Fernandez, R. T., &amp; Xiao, L. (2005). Green roof stormwater retention: Effects of roof surface, slope, and media depth. <i>Journal of Environmental Quality</i>, <i>34</i>(3), 1036–1044. <a href="https://doi.org/10.2134/jeq2004.0364">https://doi.org/10.2134/jeq2004.0364</a></li>
+<li id="ref-walsh2005">Walsh, C. J., Roy, A. H., Feminella, J. W., Cottingham, P., Groffman, P. M., &amp; Morgan, R. P. (2005). The urban stream syndrome: Current knowledge and the search for a cure. <i>Journal of the North American Benthological Society</i>, <i>24</i>(3), 706–723. <a href="https://doi.org/10.1899/04-028.1">https://doi.org/10.1899/04-028.1</a></li>
+<li id="ref-woodward2003">Woodward, D. E., Hawkins, R. H., Jiang, R., Hjelmfelt, A. T., Van Mullem, J. A., &amp; Quan, Q. D. (2003). Runoff curve number method: Examination of the initial abstraction ratio. In <i>World Water &amp; Environmental Resources Congress 2003</i> (pp. 1–10). American Society of Civil Engineers. <a href="https://doi.org/10.1061/40685(2003)308">https://doi.org/10.1061/40685(2003)308</a></li>
+<li id="ref-worldbank2022">World Bank. (2022). <i>An assessment of municipal solid waste plans, collection, recycling and disposal of Metro Manila</i>. World Bank. <a href="https://doi.org/10.1596/37766">https://doi.org/10.1596/37766</a></li>
+<li id="ref-xiao1998">Xiao, Q., McPherson, E. G., Simpson, J. R., &amp; Ustin, S. L. (1998). Rainfall interception by Sacramento's urban forest. <i>Journal of Arboriculture</i>, <i>24</i>(4), 235–244. <a href="https://doi.org/10.48044/jauf.1998.028">https://doi.org/10.48044/jauf.1998.028</a></li>
+<li id="ref-xiao2000">Xiao, Q., McPherson, E. G., Ustin, S. L., Grismer, M. E., &amp; Simpson, J. R. (2000). Winter rainfall interception by two mature open-grown trees in Davis, California. <i>Hydrological Processes</i>, <i>14</i>(4), 763–784. <a href="https://doi.org/10.1002/(sici)1099-1085(200003)14:4&lt;763::aid-hyp971&gt;3.0.co;2-7">https://doi.org/10.1002/(sici)1099-1085(200003)14:4&lt;763::aid-hyp971&gt;3.0.co;2-7</a></li>
+<!-- refs:end -->
+    </ul>
+    </details>
+    <h2 id="about" style="margin-top:56px">About this site</h2>
+    <p>Where the rain goes is a free teaching resource on nature-based solutions for urban stormwater, made for first- and second-year college students. Its explanations and numbers come from the peer-reviewed studies and U.S. EPA design fact sheets listed above, and each is cited where it is used. The paving chart uses the U.S. EPA's water-budget figure, and the block lab uses the TR-55 curve number method with simple storage assumptions that are explained under "How the lab calculates runoff." Most field studies come from temperate climates, so results in the tropics may differ. The 3D scenes are simplified models rendered in Blender, with textures, plant models, and lighting from Poly Haven (CC0). No accounts, ads, or tracking are used, and anything students type stays in their own browser. Content last reviewed December 2026.</p>
+    <h3 id="author" style="margin-top:28px">About the author</h3>
+    <p>Israelbelle Ferolino is a registered civil engineer and a registered master plumber. Israelbelle is currently pursuing an MS in Civil Engineering, specializing in water resources engineering with a focus on nature-based solutions, at the Institute of Civil Engineering, University of the Philippines Diliman.</p>
+    <footer>
+      <p class="small">By Israelbelle Ferolino. Made for students. The block lab is a teaching model and is not for design. Teaching with this site? Read the <a href="instructor.html">instructor guide</a>. <a href="privacy.html">Privacy and saved data</a>. Built with GSAP and Lenis. Text and images are licensed under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, and the code under the MIT License.</p>
+    </footer>
+  </div>
+</section>
+</main>
+
+<noscript><p class="wrap">The interactive parts of this page need JavaScript. The text and sources still work without it.</p></noscript>
+
+<script src="vendor/gsap.min.js"></script>
+<script src="vendor/ScrollTrigger.min.js"></script>
+<script src="vendor/lenis.min.js"></script>
+<script src="js/refs.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
